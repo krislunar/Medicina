@@ -15,7 +15,7 @@ Al processo di duplicazione partecipano diversi enzimi e proteine. Gli enzimi fo
    Filamento 2:  3' ───────────── 5'
    Per il filamento 1 è necessario creare dei filamenti di Okazaki perchè il DNA polimerasi costruisce solo in direzione 5'-3'.
    
-5. **DNA polimerasi I** rimuove i primer, li sostituisce con DNA  e effettua il proofreading cioè la correzione delle bozze per eliminare eventuali errori della DNA polimerasi III
+5. **DNA polimerasi I** rimuove i primer, li s ostituisce con DNA  e effettua il proofreading cioè la correzione delle bozze per eliminare eventuali errori della DNA polimerasi III
 6. **ligasi** unisce i vari frammenti di Okazaki 
 
 
@@ -24,11 +24,29 @@ Nei procarioti (es. Escheria Coli) è presente una sola origine di replicazione 
 Negli eucarioti dato che i cromosomi sono molto più lunghi e complessi, esistono migliaia di origini di replicazione distribuite lungo il genoma.
 
 
+> [!warning] Replicazione DNA Procariote e DNA Eucariote
+> Nel DNA Procariote si ha una sola origine chiamata Oric. Gli enzimi coinvolti sono:
+> - DNA polimerasi I e III
+> - primasi
+> - ligasi
+>   
+> Nel DNA Eucariote si ha molteplici punti di inizio e gli enzimi coinvolti sono:
+> - DNA $\alpha, \epsilon$ e $\delta$
+> - primasi
+> - legasi
+
+
+
+
 ## 1.1 Processo di replicazione degli eucarioti
 
 La replicazione negli eucarioti è bidirezionale.
 Da ogni origine di replicazione si formano due forcelle che avanzano in due direzioni opposte
+ 
 **1.  Riconoscimento e attivazione dell'origine di replicazione** 
+- **ORC (Origin Recognition Complex):** è un complesso formato da 6 proteine (ORC1-ORC6) che riconosce e si lega all'origine di replicazione, cioè il punto in cui inizierà la duplicazione.
+- **Cdc6 e Cdt1:** sono proteine che aiutano a caricare sul DNA il complesso MCM2-7.
+- **MCM2-7:** è il complesso formato da 6 proteine che costituisce il nucleo dell'elicasi, cioè la macchina che successivamente aprirà il DNA.
 Il complesso **ORC** si lega all'origine indicando l'origine di replicazione.
 ORC è formato da sei subunità, chiamate ORC1-ORC6.
 Entrano in azione Cdc6 e Cdt1 che partecipano al caricamento sul DNA del complesso MCM2-7, che costituisce il core dell'elicasi. Questo processo avviene durante la fas G1 del ciclo cellulare.
@@ -38,7 +56,7 @@ Entrano in azione Cdc6 e Cdt1 che partecipano al caricamento sul DNA del comples
 Dopo aver caricato MCM2-7, la cellula deve assicurarsi che la replicazione avvenga una sola volta per ogni ciclo cellulare.
 Durante G1 viene preparata l'origine.
 Nella fase S avviene l'attivazione della replicazione quando il DNA viene effettivamente duplicato.
-Nella fase S intervengono varie chinasi, tra cui le CDK, cioè chinasi ciclina-dipendenti.
+Nella fase S intervengono varie chinasi, tra cui le CDK, cioè chinasi ciclina-dipendenti, che attivano MCM2-7.
 
 *chinasi* $\rightarrow$ enzima che aggiunge un gruppo fosfato a una proteina, effettua quindi una fosforilazione.
 
@@ -47,7 +65,7 @@ La fosforilazione modifica l'attività delle proteine coinvolte nella replicazio
 
 Per attivare l'elicasi, MCM2-7 si associa ad altre proteine **Cdc45** e **GINS**, formando il complesso **CMG**.
 
-Il **CMG** costituisce l'elicasi replicativa attiva. Ora è possibile aprire il DNA e formare la forcella replicativa.
+Il **CMG** é l'elicasi replicativa attiva. Ora è possibile aprire il DNA e formare la forcella replicativa.
 
 L'elicasi CMG separa i due filamenti del DNA, rompendo le interazioni (legami a idrogeno)  che mantengono appaiate le basi complementari e consumando ATP.
 Per evitare che i singoli filamenti possano riappaiarsi o formare strutture secondarie, alle singolo filamento di DNA  si legano **RPA**, cioè *Replication Protein A*.
@@ -81,25 +99,28 @@ Il DNA polimerasi $\delta$ sintetizza invece il filamento complementare del fila
 Filamento 1:    3'-----5'
 Leading strand: 5'-----3'
 
-                    |--> frammenti di Okazaki
+                       |--> frammenti di Okazaki
 Lagging strand: ---   --- 
 Filamento 2:    5'-----3'
 ```
 
 La sintesi del leading strand avviene in maniera continua mentre quello del lagging strand invece crea dei Frammenti di Okazaki che è il tratto di DNA.
-
+![[Pasted image 20261121120534.png]]
 La DNA polimerasi $\delta$ quando arriva al frammento precedente, elimina il primer (RNA) precedente (quello che si trova davanti a quello che il pol $\delta$ sta sintetizzando) e lo rimpiazza con DNA.
+
+(*i primer vengono messi in maniera spezzata da sinistra verso destra. Mentre quando viene aggiunta il DNA si va da destra verso sinistra*)
 
 Per rimuovere i primer intervengono RNasi H e FEN1.
 - **RNasi H** riconosce l'RNA (primer) e lo rimuove
-- **FEN1** elimina particolari strutture a flap che si formano durante la sostituzione del primer
+- **FEN1** elimina particolari strutture a flap che si formano durante la sostituzione del primer, cioè una piccola sporgenza di DNA o RNA
 Il vuoto lasciato dal RNA viene sostituito con i nucleotidi del DNA.
 Tra i vari nucleotidi potrebbero comparire delle interruzione nello scheletro zucchero-fosfato chiamato **nick**.
+![[Pasted image 20261121120605.png]]
 Interviene il DNA ligasi che salda le interruzioni rimaste tra i frammenti, formando il legame fosfodiestere 
-
+![[Pasted image 20261121120643.png]]
 Il DNA polimerasi $\alpha$ non ha attività di correzione (proofeading), per questo il tratto di DNA che crea deve essere breve. 
 Il DNA polimerasi $\delta \text{ e } \epsilon$  hanno l'attività proofeading che consiste nella correzione di nucleotidi inseriti in maniera errata, viene utilizzata l'attività **esonucleasica 3'-5'**.
-Se l'ultimo nucleotide è sbagliato, la polimerasi lo rimuove andando verso il 3'-5' per poi ritornare alla direzione 5'-3' continuando la sintesi.
+Se l'ultimo nucleotide inserito è sbagliato, la polimerasi lo rimuove andando verso il 3'-5' per poi ritornare alla direzione 5'-3' continuando la sintesi, cioè ricostruisce il filamento errato.
 
 Errori non corretti possono portare a mutazioni permanenti oncogeniche.
 
@@ -217,12 +238,12 @@ L'idea era che se un gene subisce una mutazione, ne impedisce il corretto funzio
 Successivamente è nato una nuova idea dove il gene è una catena polipeptidica perchè una proteina può essere costituita da più catene polipeptidiche.
 
 Un gene può essere definito in base a tre criteri principali:
-- **Cistrone** è l'elemento base responsabile del trasferimento dell'informazione genetica dai genitori alla progenie.
+- **Cistrone** è l'elemento base responsabile del trasferimento dell'informazione genetica dai genitori alla progenie. Rappresenta la funzione del gene.
 - **Recon**
   E'  la più piccola regione di DNA in grado di separarsi e ricombinarsi tramite crossing-over durante la meiosi. La ricombinazione può avvenire all'interno del gene stesso
   ![[Pasted image 20260930105759.png]]
 - **Muton**
-  è l'elemento più piccolo di DNA la cui alterazione o sostituzione causa una mutazione genetica
+  è l'elemento più piccolo di DNA la cui alterazione o sostituzione causa una mutazione genetica. Può corrispondere a un singolo nucleotide. 
 
 ## 2.1 Struttura del gene
 
@@ -285,7 +306,7 @@ L'operone è un segmento di DNA costituito da 3 regioni fondamentali:
 **1. PROMOTORE**
 è una sequenza di DNA che permette il legame con la RNA polimerasi per avviare la trascrizione.
 **2. OPERATORE**
-è una sequenza di DNA localizzata tra il promotore e i geni strutturali. Funziona da interruttore ed è il sito di legame per il repressore, una proteina codificata da un gene regolatore esterno o adiacente all'operone.
+è una sequenza di DNA localizzata tra il promotore e i geni strutturali. Funziona da interruttore e, perché permette di controllare se i geni strutturali di un operane possono essere trascritti oppure no, ed è il sito di legame per il repressore, una proteina codificata da un gene regolatore esterno o adiacente all'operone.
 **3. GENI STRUTTURALI**
 sono sequenze che codificano per le proteine del batterio.
 
@@ -296,9 +317,9 @@ Un esempio di operone è l'**operone lac**.
 Il lattosio è uno zucchero che il batterio *E. coli*  può utilizzare come fonte di energia. Per poterlo utilizzare il batterio ha bisogno di alcun proteine come **β-galattosidasi**, **permeasi** e **transacetilasi**.
 Il batterio potrebbe continuare  produrre queste proteine anche in assenza del lattosio quindi è necessario qualcuno che coordini la produzione, per questo eisste l'operone lac.
 L'operone lac contiene al suo interno tre geni principali:
-**lacZ → β-galattosidasi**  
-**lacY → permeasi**  
-**lacA → transacetilasi**
+**lacZ → β-galattosidasi**  (scompone il lattosio in glucosio e galattosio)
+**lacY → permeasi**  (permette al lattosio di entrare nei batteri)
+**lacA → transacetilasi** (trasferisce gruppi acetile su alcune molecole )
 
 Queste tre geni sono diversi e producono diverse proteine ma sono tutti collegati allo sfruttamento del lattosio.
 
@@ -309,7 +330,7 @@ Il promotore è la regione dove la RNA polimerasi si lega e inizia la sintetizza
 La cellula possiede il gene lacl, che produce il repressore. In assenza del lattosio il gene lacl si lega all'operatore, che ostacola il passaggio dell'RNA polimerasi verso i geni che devono essere trascritti. 
 
 #### Presenza di lattosio
-Una parte del lattosio viene trasformata in una molecola chiamata **allolattosio**. L'allolattosio è importante perché si lega al repressore.
+Quando il lattosio entra in una cellula batterica, una parte del lattosio viene trasformata in una molecola chiamata **allolattosio**. L'allolattosio è importante perché si lega al repressore.
 Quando l'allolattosio si lega al repressore, **il repressore cambia forma**.
 
 Questo cambiamento di forma è importante perché il repressore non riesce più a legarsi all'operatore nello stesso modo.
@@ -338,20 +359,23 @@ Questo complesso aiuta la RNA polimerasi a lavorare più efficacemente sul promo
 Quando una cellula eucariotica deve produrre una proteina, deve prima trascrivere il gene, cioè utilizzare l'informazione contenuta nel DNA per produrre una molecola di RNA.
 La RNA polimerasi II costruisce il pre-mRNA usando un filamento di DNA come stampo.
 
-La RNA polimerasi per capire dove iniziare la trascrizione e quanto deve essere attivo quel gene, la cellula deve inviare segnali che lo indicano.
+La RNA polimerasi per capire ***dove** iniziare la trascrizione e **quanto** deve essere attivo quel gene*, la cellula deve inviare segnali che lo indicano.
 Questi segnali sono costituiti da particolari sequenze di DNA che regolano l'espressione di un gene e vengono chiamate **elementi regolatori in cis**.
-
+Servono a controllare l'espressione dei geni, cioè stabiliscono se un gene deve essere trascritto e con quale intensità.
 Tra gli *elementi regolatori in cis* troviamo
-- promotore 
-- enhancer
-- silencer
-- insulator
+- **promotore** è la regione di DNA in cui si assemblano i fattori necessari per il reclutamento della RNA polimerasi e l'inizio della trascrizione.
+- **enhancer :** è una sequenza che aumenta la trascrizione di un gene.
+- **silencer :** è una sequenza che riduce o inibisce la trascrizione.
+- **insulator** è una sequenza che può impedire o limitare l'interazione tra elementi regolatori.
 
 A questi elementi si legano delle proteine prodotte dalla cellula chiamate **fattori in trans**. Per esempio, un fattore di trascrizione può riconoscere una determinata sequenza di DNA e legandosi ad essa, favorisce o ostacola la trascrizione.
 
-I promotori sono sequenze di DNA che avviano la trascrizione dei geni e si trovamp all'inizio del gene.
+Quindi i fattori in trans permettono di interpretare i segnali presenti negli elementi in cis.
 
-Il punto preciso dove comincia la sintesi dell'RNA viene chiaamto **TSS** (*Transcription Start Site*).
+##### Promotori
+I promotori sono sequenze di DNA che avviano la trascrizione dei geni e si trovano all'inizio del gene.
+
+Il punto preciso dove comincia la sintesi dell'RNA viene chiamato **TSS** (*Transcription Start Site*).
 
 All'interno di alcuni promotori eucariotici può essere presente una sequenza chiamata **TATA box**. 
 Si chiama TATA box perché è ricca di adenina e timina e una sequenza di consenso tipica è **TATAAA**.
@@ -361,14 +385,17 @@ Il TATA box aiuta la cellula a riconoscere e organizzare il promotore.
 La TATA box viene riconosciuta da una proteina chiamata **TBP** ( *TATA-Binding Protein* ).
 Il TBP è una proteina che si lega alla TATA box.
 
-La TBP non lavora da sola, ma fa parte di un complesso più grande chiamato **TFIID**, che è uno dei fattori generali di trascrizione. 
+La TBP non lavora da sola, ma fa parte di un complesso più grande chiamato **TFIID**, che è uno dei **fattori generali di trascrizione**. 
+
+- **TBP (TATA-Binding Protein):** è una proteina che riconosce e si lega direttamente alla TATA box.
+- **TFIID:** è un complesso proteico più grande, che contiene al suo interno la TBP e altre proteine chiamate TAF.
 
 I fattori generali di trascrizione sono proteine che aiutano a preparare tutto ciò che serve per iniziare la trascrizione da parte della RNA polimerasi II.
 
 La RNA polimerasi II è l'enzima che sintetizza il pre-mRNA dei geni che codificano proteine, però non si posiziona automaticamente sul promotore.
 Per questo sono necessari i vari fattori di trascrizione come TBP, TFIID, TATA-box e TSS che insieme al RNA polimerasi II formano il **complesso di pre-inizio** chiamato PIC ( *Pre-Initiation Complex* ).
 
-Non tutti i geni hanno una TATA box, alcuni promotori eucariotici ne sono primi.
+Non tutti i geni hanno una TATA box, alcuni promotori eucariotici ne sono privi.
 
 Per capire quanto attivamente trascrivere un gene, se ne occupano altre sequenze regolatrici.
 Alcune di queste si trovano vicine al promotore e vengono chiamate **elementi del promotore prossimale**.
@@ -378,16 +405,17 @@ La GC box sono breve sequenza di DNA ricca di guanina e citosina, mentre la CAAT
 Favoriscono la trascrizione ovvero aumentano la probabilità che il sistema di trascrizione si formi e che l'inizio della trascrizione avvenga e rendere più efficiente.
 Il GC box può essere riconosciuto da specifici fattori di trascrizione come **SP1**.
 
+##### Enhancer & Silencer
 Esistono poi sequenze regolatrici che possono trovarsi molto lontane dal promotore e sono gli **enhancer** e i **silencer**.
 
 Un enhancer è una sequenza di DNA che può aumentare la trascrizione di un determinato gene.
 All'enhancer si lega un proteina chiamata **attivatore** che è un fattore di trascrizione che favorisce l'espressione del gene.
-Anche se l'enhancer potrebbe trovarsi dal gene, per via della struttura del DNA che può ripiegarsi nello spazio, può diventare fisicamente vicino al promotore. Questo ripiegamento viene chiamato **DNA looping**, cioè formazione di un'ansa del DNA.
+Anche se l'enhancer potrebbe trovarsi lontano dal gene, per via della struttura del DNA che può ripiegarsi nello spazio, può diventare fisicamente vicino al promotore. Questo ripiegamento viene chiamato **DNA looping**, cioè formazione di un'ansa del DNA.
 
 La proteina attivatrice legata all'enhancer può interagire con le proteine presenti sul promotore direttamente o attraverso altri complessi proteici come il **Mediatore**.
-L'enhancer aumenta la produzione di RNA.
-
-Il silencer è una sequenza di DNA alla quale si legano le proteine chiamate **repressori**. 
+L'enhancer aumenta la produzione di RNA e il DNA looping avvicina fisicamente le sequenze, il mediatore aiuta le proteine a dialogare tra loro.
+![[Pasted image 20261122170947.png]]
+Il silencer è una sequenza di DNA alla quale si legano le proteine chiamate **repressori** e può trovarsi ovunque. 
 Il silencer possono ostacolare la formazione o il funzionamento del complesso necessario alla trascrizione oppure favorire uno stato della cromatina meno favorevole alla trascrizione.
 
 Gli insulator aiutano a creare dei confini tra diverse regioni regolatrici del genoma.
@@ -466,6 +494,10 @@ Il controllo traduzionale controlla quanto spesso la cellula deve utilizzare l'm
 La traduzione avviene nel citoplasma attraverso i ribosomi.
 I ribosomi leggono le informazioni contenute nell'mRNA e assemblano gli amminoacidi per formare una proteina.
 I ribosomi per formare la proteina necessita di formare prima un complesso chiamato **fattori di inizio della traduzione**.
+Il loro compito è aiutare ad assemblare il complesso necessario per iniziare la traduzione, mettendo in posizione:
+- la subunità piccola del ribosoma
+- l'mRNA
+- il tRNA iniziatore.
 
 Questi fattori aiutano a preparare e assemblare i componenti necessari per avviare la traduzione, riducendo l'attività di alcuni fattori, diventa difficile avviare la traduzione.
 
@@ -482,6 +514,9 @@ Non deve necessariamente fermare uno per uno tutti i ribosomi che stanno già la
 Non blocca tutti gli mRNA 
 
 
+> [!warning] ATP & GTP
+> Vengono utilizzati due energia: ATP e GTP.
+> L'ATP serve per caricare gli amminoacidi sui tRNA. Invece il GTP fornisce energia durante la traduzione
 
 
 #### 4) Post-traduzionale
@@ -495,7 +530,7 @@ La catena appena sintetizzata deve:
 - degradata se non serve più
 
 $\boxed{\text{ FOLDING }}$
-La proteina appena sintetizzata è una catena di amminoacidi perchè per funzionare deve avere una struttura 3D.
+La proteina appena sintetizzata è una catena di amminoacidi di forma lineare (prima struttura). Non è funzionante perchè per funzionare deve avere una struttura 3D.
 Il processo viene chiamato **folding**.
 Per il folding intervengono chaperone e chaperonine (sono proteine) come **HSP60** ( chaperonina ) negli eucarioti che si trova nei mitocondri mentre nei batteri si hanno il sistema omologo **GroEL**
 
@@ -511,21 +546,19 @@ Esistono divere modifiche chimiche come
   aggiunta di catene di zucchero alla proteina. Possono influenzare stabilità, ripiegamento e riconoscimento 
   
 - **acetilazione** 
-  modificano proprietà e le interazioni della proteina o la sua posizione
+  modificano proprietà e le interazioni della proteina o la sua posizione. Aggiunge gruppo acetile (*gruppo con due atomi di carbonio*).
 
 - **acilazione** 
-  modificano proprietà e le interazioni della proteina o la sua posizione
+  modificano proprietà e le interazioni della proteina o la sua posizione. Aggiunge gruppo acile (derivato degli acidi carbossilici)
 
 
 $\boxed{\text{ PROTEOLISI }}$
-
 La proteina prodotta sotto forma di precursore che deve essere tagliata per diventare attiva, come l'insulina.
 Viene inizialmente prodotta come preproinsulina, che viene poi modificata ottenendo proinsulina che viene successivamente sottoposta a taglio proteolitico per ottenere l'insulina.
-
+Il taglio viene effettuato da un'enzima proteasi.
 
 
 $\boxed{\text{ PROTEIN TARGETING }}$
-
 Le proteine una volta prodotte devono arrivare in posti diversi come nucleo, mitocondri, all'interno della membrana, fuori della cellula o rimanere nel citoplasma.
 
 
@@ -547,6 +580,8 @@ Il proteasoma è un grande complesso proteico che riconosce le proteine marcate 
 
 ## 4.3  Le Tre RNA Polimerasi ( I - II - III )
 
+
+*RNA pol* tracrive DNA in RNA
 Nelle cellule eucariotiche esistono diversi RNA polimerasi che trascrive diversi RNA.
 Esistono tre tipi di RNA polimerasi e si differenziano dal tipo di RNA prodotti:
 
@@ -559,9 +594,9 @@ Per costruire il ribosoma servono $\text{ 18S, 5.8S, 28S 5S }$
 
 ### RNA polimerasi I
 
-Lavora principalmente nel nucleolo, una regione del nucleo coinvolta nella produzione dei ribosomi. 
+Lavora principalmente nel **nucleolo**, una regione del nucleo coinvolta nella produzione dei ribosomi. 
 
-Produce un grande precursore chiamato **45S pre-rRNA**.  
+Produce un grande precursore chiamato **45S pre-rRNA**, che serve per costruire i ribosomi.  
 Il precursore viene modificato e tagliato per ottenere 3 rRNA : 
 - 18S
 - 5.8S
@@ -571,9 +606,13 @@ Il precursore viene modificato e tagliato per ottenere 3 rRNA :
 
 Affinché **RNA polimerasi I** possa iniziare la trascrizione del **45S pre-rRNA**, deve essere posizionata correttamente sul DNA. Per stabilire dove deve iniziare la trascrizione è presente un **promotore**, cioè una regione di DNA che precede il tratto che verrà trascritto.
 
-Il promotore della Pol I comprende principalmente due elementi: l'**UCE (Upstream Control Element)**, che si trova più a monte, e il **core promoter**, che si trova vicino al **punto di inizio della trascrizione**.
-
-Per il riconoscimento e l'organizzazione del promotore intervengono diversi fattori. **UBF** si lega all'UCE, mentre **SL1** si associa al core promoter. Questi fattori contribuiscono a formare il complesso di inizio e a **reclutare e posizionare correttamente RNA polimerasi I**, permettendole di iniziare la trascrizione del gene che produce il **45S pre-rRNA**.
+Il promotore della Pol I comprende principalmente due elementi: 
+- l'**UCE (Upstream Control Element)**, che si trova più a monte, e
+- il **core promoter**, che si trova vicino al **punto di inizio della trascrizione**.
+![[Pasted image 20261122181720.png]]
+Per il riconoscimento e l'organizzazione del promotore intervengono diversi fattori. 
+**UBF** si lega all'UCE, mentre **SL1** si associa al core promoter. 
+Questi fattori contribuiscono a formare il complesso di inizio e a **reclutare e posizionare correttamente RNA polimerasi I**, permettendole di iniziare la trascrizione del gene che produce il **45S pre-rRNA**.
 
 
 
@@ -581,6 +620,7 @@ Per il riconoscimento e l'organizzazione del promotore intervengono diversi fatt
 ### RNA polimerasi II
 
 La **RNA polimerasi II** si trova nel **nucleoplasma**, cioè nella parte del nucleo al di fuori del nucleolo.
+![[Pasted image 20261123095939.png]]
 
 La Pol II trascrive principalmente i geni che producono:
 
@@ -623,11 +663,18 @@ Per posizionare l'RNA polimerasi II sono necessari dei fattori generali di trasc
 
 I fattori di trascrizione sono:
 - **TFIID** riconosce  e si lega la promotore, contribuisce a stabilizzare dove deve iniziare la trascrizione. E' composto da TBP e TAF
-- **TFIIA** stabilisce il complesso formato da TFIIS e DNA, rendendo più stabile il legame con il promotore
+- **TFIIA** stabilisce il complesso formato da TFIIS-ilDNA, rendendo più stabile il legame con il promotore
 - **TFIIB** contribuisce a posizionare correttamente la pol II rispetto al punto di inizio. Può riconoscere un elemento del promotore chiamato **BRE**.
 - **TFIIF** si lega alla Pol II e favorisce l'arrivo del Pol II sul promotore.
 - **TFIIE**  contribuisce al reclutamento e alla regolazione di TFIIH, preparando le condizioni per l'apertura del DNA
 - **TFIIH**  contribuiscono all'apertura del DNA, utilizzando ATP e fosforila il CTD della Pol II, favorendo il passaggio dall'inizio all'allungamento.
+
+> [!NOTE] Sintesi
+> 1. TFIID riconosce il promotore e si lega al DNA.
+>2. Si aggiungono TFIIA e TFIIB.
+>3. **La RNA polimerasi II arriva insieme a TFIIF**, che è già associato a essa.
+>4. Si aggiungono TFIIE e TFIIH.
+
 
 I fattori generali permettono di costruire l'apparato di base ma non sono sufficienti da soli a spiegare come la cellula scelga quali geni trascrivere.
 Per questo esistono gli attivatori, proteine che si legano a specifiche regolatorie.
@@ -642,11 +689,12 @@ Un esempio di fattore di trascrizione specifico sono gli ormoni steroidei.
 
 
 #### Ormoni steroidei 
-
+*Si parla di come gli ormoni regolano l'espressione dei geni*
 Gli ormoni steroidei sono lipofili, quindi possono attraversare la membrana plasmatica.
-Una volta entrati nella cellula, incontrano il loro recettore.
+**1.** Una volta entrati nella cellula, incontrano il loro recettore.
 Il recettore è una proteina che ha la capacità di riconoscere specifiche sequenze di DNA.
-Quando l'ormone si lega al recettore, il recettore cambia conformazione e può attivare la regolazione della trascrizione.
+**2.** Quando l'ormone si lega al recettore, il recettore cambia conformazione e può attivare la regolazione della trascrizione.
+
 In assenza di ormone, il recettore è mantenuto inattivo dal legame con proteine **chaperone** (come **Hsp70**, **Hsp90**, **Hsp56**).
 Il legame con l'ormone provoca un cambio conformazionale che causa il **distacco delle chaperone**. Il complesso ormone-recettore dimerizza e si trasloca nel nucleo
 
@@ -702,7 +750,7 @@ Le alterazioni nella funzionalità o nell'espressione dei recettori steroidei so
 
 Il processo di trascrizione del DNA si compone di tre fasi:
 **1.  Fase di inizio**
-Il processo quando i fattori di trascrizione riconoscono e legano il sito promotore, permettendo l'aggancio del RNA polimeras, la quale una volta riconosciuto il sito promotore iniziale la sintetizzazione di una catena di nucleotidi.
+Il processo quando i fattori di trascrizione riconoscono e legano il sito promotore, permettendo l'aggancio del RNA polimerasi, la quale una volta riconosciuto il sito promotore iniziale la sintetizzazione di una catena di nucleotidi.
 
 **2)  Fase di allungamento**
 La RNA pol sintetizza un trascritto di RNA, inserendo i ribonucleotidi in direzione **5'-3'**
@@ -1130,7 +1178,7 @@ Il ribosoma è la struttura cellulare che permette di trasformare l'informazione
 Il ribosoma è costituito da due subunità: 
 - **minore** 
   nei procarioti sono 30S e contiene rRNA 16S
-  negli eucarioti sono 50S e contiene rRNA 18S
+  negli eucarioti sono 40S e contiene rRNA 18S
   
 - **maggiore**
   nei procarioti sono 50S e contiene rRNA 23S e 5S
@@ -1210,7 +1258,7 @@ Esistono codoni speciali come:
  **AUG** specifica la metionina e codone di inizio
 **UAA - UAG - UGA** codoni di STOP
 
-Nei codoni esiste un fenomeno chiamato wobble.
+Nei codoni esiste un fenomeno chiamato **wobble**.
 Durante l'appaiamento tra il codone e l'anticodone, le prime due basi del codone devono appaiarsi in maniera molto preciso, mentre la terza base è più flessibile.
 Per esempio se la terza base è una *guanina* ( G ) non deve necessariamente appaiarsi con una *citosina* ( C ) ma può appaiarsi anche con *uracile* ( U ) in certe determinate condizioni.
 Quindi per questo un anticodone può legarsi a più codoni, quindi un amminoacido può essere riconosciuto da più codoni.
@@ -1231,6 +1279,7 @@ Hanno lo scopo principale di contenere sempre informazioni, ma che servono ad ai
 Regola l'efficienza dell'inizio della traduzione.
 Quando la subunità minore del ribosoma viene reclutata nel mRNA, inizia a cerca AUG, il codone di inizio.  Prima di AUG troviamo 5' UTR.
 Per iniziare la traduzione non basta la presenza di AUG, cioè appena si trova AUG si inizia la traduzione ma viene influenzato anche da una sequenza di nucleotidi chiamato **sequenza di Kozak**. 
+La sequenza di Kozak viene chiamata anche **sequenza di consenso**.
 La sequenza di Kozak viene spesso rappresentato come `gccRccAUGG`, dove R è purina cioè può essere adenina (A) o guanina (G).
 La sequenza consenso permette di valutare se il contesto nucleotidico che circonda il codone AUG è favorevole o meno all'inizio della traduzione.
 Se è favorevole, il ribosoma ha maggiori probabilità di iniziare la traduzione in quel punto di AUG, altrimenti il ribosoma oltrepassa quel AUG e potrebbe iniziare nel AUG successivo.
@@ -1339,7 +1388,7 @@ Il GTP legato a eLF2 viene idrolizzato diventando GDP e fosfato inorganico, dive
 Il tRNA con metionina si trova nel sito P e il ribosoma è pronto per iniziare l'allungamento della proteina.
 
 **Nei procarioti**
-L'mRNA contine il Shine-Dalgo (una sequenza) che si appaia con una regione complementare dell'rRNA 16S (fa parte della subunità ribosomiale 30S).
+L'mRNA contiene il Shine-Dalgo (una sequenza) che si appaia con una regione complementare dell'rRNA 16S (fa parte della subunità ribosomiale 30S).
 L'appaiamento aiuta  a posizionare correttamente il ribosoma vicino al codone di inizio.
 
 
@@ -1513,7 +1562,7 @@ Esistono diversi tipi di chaperon:
 Sono piccole chaperon che intervengono soprattutto quando la cellula è sottoposta a stress, come temperature elevate.
 Quando una proteina comincia a perdere la sua forma, può esporre regioni idrofobiche che normalmente dovrebbe rimanere nascoste.
 Le sHsp si legano a queste proteine e impediscono che si attacchino tra loro.
-Si chiama *holdasi* perchè le trattengono temporaneamente in uno stato recuperabile. Non consumano ATP per svolgere questa funzione.
+Si chiama ***holdasi*** perchè le trattengono temporaneamente in uno stato recuperabile. Non consumano ATP per svolgere questa funzione.
 
 **2.  Famiglia Hsp70**
 Queste chaperon aiutano le proteine a raggiungere una conformazione corretta. Si legano a regioni della catena polipeptidica che potrebbero causare aggregazione e utilizzano l'energia dell'ATP per regolare il legame e il rilascio della proteina.
@@ -1628,19 +1677,28 @@ Il core 20S è formato da quattro anelli sovrapposti:
 ##### 2. **Autofagia**
 L'autofagia permette di portare materiale cellulare (es. aggregati proteici) in compartimenti contenenti enzimi digestivi, chiamati ***lisomi***. 
 Elimina *aggregati di proteine* o *materiali cellulari grandi*.
-
+1. La cellula individua il materiale da eliminare.
+2. Questo materiale viene circondato da una membrana, formando una struttura chiamata **autofagosoma**.
+3. L'autofagosoma si fonde con un **lisosoma**.
+4. Il lisosoma contiene enzimi digestivi che degradano il materiale al suo interno.
+5. I prodotti della degradazione possono essere recuperati e riutilizzati dalla cellula.
+![[Pasted image 20261125114154.png]]
 ### UBL
 
 L'**UBL** sono proteina simili all'ubiquitina che si legano a proteina bersaglio per modificarne il comportamento.
 L'UBL si dividono in diversi tipi:  
 - **SUMO**
   modifica le proteine influenzandone la posizione nel nucleo, l'attività e la regolazione della trascrizione.
-  
+  La sua funzione è modificare il comportamento delle proteine bersaglio.
+
 - **NEDD8**
+  NEDD8 è una proteina che si lega alle **culline**.
   modifica le proteine chiamate *culline* e regola l'attività di sistemi coinvolti nel controllo del ciclo cellulare
   
 - **ISG15**
   partecipa alla risposta antivirale e viene prodotta in quantità maggiori in risposta agli interferoni che sono molecole coinvolte nella risposta immunitaria
+  Quando una cellula viene esposta a un'infezione virale, può produrre delle molecole chiamate **interferoni**.
+  Gli interferoni sono proteine di segnalazione che attivano le difese antivirali delle cellule.
   
 - **FAT10**
   indirizza alcune proteine verso la degradazione proteasomica

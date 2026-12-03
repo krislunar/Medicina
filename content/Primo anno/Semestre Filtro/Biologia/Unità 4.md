@@ -1,4 +1,4 @@
-# 1. Mutazioni geniche
+# 1. ==🟠Mutazioni geniche==
 
 L'aggiunta, la perdita o la sostituzione di uno o più nucleotidi può portare ad una **mutazione puntiforme** o ad una **mutazione indel**
 
@@ -16,6 +16,7 @@ Un esempio è l'***anemia falciforme***, in cui la tripletta per l'acido glutamm
 La sostituzione crea una nuova tripletta corrispondente a un **codone di stop**.
 Questo provoca l'interruzione anticipata della sintesi proteica e quindi la formazione di una **proteina tronca**. 
 
+####  Mutazioni Indel         
 Le mutazioni indel comportano l'aggiunta o la rimozione di uno o più nucleotidi nella sequenza genica e si distinguono in:
 
 **4.  Mutazione puntiforme ( indel ristretto )**
@@ -31,9 +32,10 @@ In base alla posizione della base può spostare il frame di lettura nel codice g
 Il DNA contiene i geni e i geni sono organizzati sui cromosomi.
 Il **genoma** è l'insieme completo del materiale genetico (tutto il DNA) di un organismo, mentre i **geni** sono specifici segmenti di quel DNA.
 
-Le mutazioni geniche modificano la sequenza del DNA all'interno di un gene, con la sostituzione, aggiunta o eliminazione di alcune base.
-
-Le mutazioni genomiche modificano il numero di cromosomi.
+> [!warning] Mutazione Geniche vs Mutazione Genomiche
+> Le mutazioni geniche modificano la sequenza del DNA all'interno di un gene, con la sostituzione, aggiunta o eliminazione di alcune base.
+> 
+> Le mutazioni genomiche modificano il numero di cromosomi.
 
 Per *corredo cromosomico* si intende per insieme di cromosomi presenti nella cellula. 
 - **aploide ( $n$ )**: un corredo completo, cioè 23 cromosomi
@@ -98,7 +100,7 @@ La cellula possiede diversi meccanismi di riparazione, ciascuno specializzato in
 
 ##### BER - Base Excision Repari
 Il sistema corregge le basi danneggiate chimicamente ( causate da *ossidazione*  o della *deaminazione* )
-**1.**  Una DNA glicolisi riconosce la base alterata e la rimuove.
+**1.**  Una DNA glicosilasi riconosce la base alterata e la rimuove.
 **2.**  Si forma un sito privo di base chiamato *sito AP*
 **3.**  Altri enzimi eliminano la parte danneggiata. 
 **4.**  DNA polimerasi inserisce il nucleotide corretto
@@ -264,7 +266,7 @@ Nella seconda generazione incrociando i due fiori rosa, si ottengono
 - $Rr$: fiori rosa
 - $rr$: fiori bianchi
 
-Il rapporto è quindi 1:2:11:2:11:2:1 sia per i genotipi sia per i fenotipi.
+Il rapporto è quindi $1:2:1$ sia per i genotipi sia per i fenotipi.
 
 Nella codominanza entrambi gli alleli si esprimono nell'eterozigote senza che uno mascheri l'altro.
 Un esempio è il gruppo sanguigno $AB$ e ha un genotipo $I^AI^B$, contiene l'antigene A che l'antigene B.
@@ -298,7 +300,7 @@ Nel plasma, la parte liquida, si trovano normalmente anticorpi contro gli antige
 
 Il fattore Rh è un altro sistema di antigeni presenti sui globuli rossi. In una semplificazione mendeliana, si considera spesso l'antigene D:
 
-- $DD$ oppure $Dd$dDd: Rh positivo (${Rh}^+$);
+- $DD$ oppure $Dd$: Rh positivo (${Rh}^+$);
 - $dd$: Rh negativo (${Rh}^-$).
 
 
@@ -307,6 +309,10 @@ L'allele $D$ viene considerato dominante rispetto a $d$. Perciò una persona $Dd
 Il sistema ABO e il fattore Rh sono due caratteristiche distinte: una persona può essere, per esempio, A positivo, A negativo, 0 positivo oppure 0 negativo.
 
 ![[Pasted image 20261011160407.png|400]]
+
+Per capire la donazione, devo guardare gli antigeni del gruppo che sta donando e gli anticorpi di chi riceve.
+Nelle trasfusioni di globuli rossi conta soprattutto che gli anticorpi del ricevente non trovino antigeni corrispondenti sui globuli rossi del donatore.
+
 
 # 2.6 Pleiotropia ed eredità poligenica
 
@@ -580,7 +586,7 @@ In questa regione sono presenti geni la cui espressione dipende dall'origine par
 ![[Pasted image 20261012124008.png]]
 
 La malattia può essere causata da 
-- una **delezione** della regione paterna, cioè manca la regione paterna che contiene i geni interessari
+- una **delezione** della regione paterna, cioè manca la regione paterna che contiene i geni interessati
 - **disomia uniparentale materna**: il bambino eredita entrambe le copie del cromosoma 15 dalla madre ma hanno l'imprinting (silenziati) quindi non sostituiscono l'espressione fornita dai geni paterni.
 - **difetto dell'imprinting** le copie del DNA possono essere presenti, ma le marcature epigenetiche sono anomale e la regione paterna non viene espressa correttamente.
 
@@ -630,7 +636,7 @@ Permettono di riconoscere ciascun cromosoma e di individuare eventuali perdite, 
 #### Bandeggio G (GTG)
 Il campione viene trattato con **tripsina**, un enzima che digerisce alcune proteine e poi colorato con Giemsa.
 
-Il risultato è un alternarsi di bande scire e chiare.
+Il risultato è un alternarsi di bande scure e chiare.
 - Le **bande G scure** sono generalmente ricche di basi **A** e **T**, hanno una densità genica mediamente inferiore e replicano più tardi durante la fase S del ciclo cellulare.
   Sono spesso associate a cromatina più condensata.
   
@@ -639,7 +645,7 @@ Il risultato è un alternarsi di bande scire e chiare.
 
 
 #### Bandeggio Q (QFQ)
-Utilizza la quinacrina, un colorante fluorescente. Le regioni ricche di A e T mostrano una fluorescenza più intensa.
+Utilizza la **quinacrina**, un colorante fluorescente. Le regioni ricche di A e T mostrano una fluorescenza più intensa.
 
 
 #### Bandeggio R (RHG)
@@ -763,8 +769,7 @@ Esistono diversi tipi di modificazioni:
 - Traslocazione
 
 #### Delezione
-Una **delezione** si verifica quando un segmento di un cromosoma viene persona.
-![[Pasted image 20261012162004.png]]
+Una **delezione** si verifica quando un segmento di un cromosoma viene perso.![[Pasted image 20261012162004.png]]
 
 La perdita del segmento porta alla perdita di informazioni contenute nel segmento C ed è grave soprattutto se quel tratto contiene geni importanti.
 
@@ -867,7 +872,7 @@ Nel cromosoma "speciale" contiene materiale genetico rilevante del cromosoma 21.
 
 Una **traslocazione cromosomica** è un'alterazione strutturale nella quale un segmento di un cromosoma si sposta o si attacca a un altro cromosoma.
 
-Il caso classico è dovuto a una traslocazione robertsoniana. Il materiale del braccio lungo del cromosoma 21 è presente in un altro cromosoma, coinvolge soprattutto cromosomi acrocentrici ( 13 14 15 21 22 ).
+Il caso classico è dovuto a una traslocazione robertsoniana. Il materiale del braccio lungo del cromosoma 21 è presente in un altro cromosoma, coinvolge soprattutto **cromosomi acrocentrici** ( 13 14 15 21 22 ).
 La cellula quindi contiene 46 cromosomi invece di 47.
 
 Quindi non conta solo il numero di cromosomi ma quale materiale genetico è presente e in quante copie.
@@ -1029,7 +1034,7 @@ Se invece tutte le copie del DNA mitocondriale sono tutte normali o mutate, si p
 In un caso di **eteroplasmia**, le cellule possono tollerare una certa quantità di mtDNA mutato grazie alle copie normali. Però se la quantità supera l'**effetto soglia**, la produzione di energia può diventare insufficiente.
 
 I figli di una stessa madre possono ereditare percentuali diverse di DNA mitocondriale mutato.
-Durante la formazione degli ovociti, possono ricevere proporzione diversa di copie mutate e normali. Questo fenomeno viene chiamato **collo di bottgilia mitocondirale**.
+Durante la formazione degli ovociti, possono ricevere proporzione diversa di copie mutate e normali. Questo fenomeno viene chiamato **collo di bottiglia mitocondriale**.
 
 
 #### Principali patologie mitocondriali
@@ -1038,7 +1043,7 @@ Durante la formazione degli ovociti, possono ricevere proporzione diversa di cop
   Colpisce soprattutto le cellule gangliari della retina e il nervo ottico, provocando una perdita subacuta della vista, spesso in entrambi gli occhi. È più frequente nei maschi, anche se la mutazione può essere trasmessa dalla madre a entrambi i sessi.
   
 - **MELAS**
-  uò provocare problemi neurologici, cefalea, crisi epilettiche e alterazioni simili a un ictus, ma non necessariamente dovute a un'ostruzione vascolare classica.
+  Può provocare problemi neurologici, cefalea, crisi epilettiche e alterazioni simili a un ictus, ma non necessariamente dovute a un'ostruzione vascolare classica.
   
 - **MERRF**
   Significa epilessia mioclonica con fibre rosse sfilacciate. Può causare scosse muscolari involontarie, epilessia, difficoltà di coordinazione e debolezza muscolare. Le fibre rosse sfilacciate sono un reperto caratteristico che può essere osservato nella biopsia muscolare.

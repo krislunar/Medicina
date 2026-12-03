@@ -2,15 +2,17 @@
 # 1 Nucleo e genoma delle cellule eucariotiche 
 
 Il DNA umano è suddiviso in 46 cromosomi ( 23 padre e 23 madre).
-Questi cromosomi sono suddivisibili in 44 autosomi ( 22 coppie di cromosomi non sessuali ) e in due cromosomi sessiali ( $XY$ e $XX$  ).
+Questi cromosomi sono suddivisibili in 44 autosomi ( 22 coppie di cromosomi non sessuali ) e in due cromosomi sessuali ( $XY$ e $XX$  ).
 Il cromosoma che determina il sesso è portato dallo spermatozoi che può contenere $X$ e $Y$.
 Le cellule uovo possono contenere solo il cromosoma sessuale $X$.
+Per cromosomi autosomi si intende quelle che non determinano il sesso.
 
 ## 1.1 Cellula procariote
 La cellula procariote possiede un solo cromosoma circolare che si trova nel nucleoide, una regione del citoplasma e non si trova nel nucleo.
 Non usano gli istoni ma proteine chiamate **NAPs**.
 La replicazione ha inizio da un singolo sito e prosegue per tutta la lunghezza del cromosoma.
 Oltre al cromosoma si trovano anche plasmidi, piccoli anelli extra di DNA, che contengono geni utili per la cellula, come quelli per la resistenza agli antibiotici o per lo scambio genico.
+![[Pasted image 20261119084649.png]]
 
 
 ## 1.2 Cariotipo
@@ -28,11 +30,15 @@ Il cariotipo può variare in determinate condizioni patologiche:
 ## 1.3 Cellule aploidi ($n$) e diploidi ( $2n$ )
 
 Il **DNA** contiene le informazioni genetiche della cellula. L'informazione genetica di una cellula eucariotica è suddiviso in più filamenti che prendono il nome di **cromosomi**.
+Una cellula somatica ha 46 cromosomi, organizzati in 23 coppie.
 Il **corredo cromosomico** è l'insieme dei diversi tipi di cromosomi necessari per contenere una copia completa del patrimonio genetico dell'organismo.
 Il corredo cromosomico indica il numero di cromosomi all'interno di una cellula somatica
 Un singolo corredo cromosomico umano comprende 23 cromosomi:
 - 22 autosomi  (cromosomi somatici)
 - 1 eterosoma ( cromosoma sessuale $X$ è $Y$ )
+
+Una cellula somatica possiede **due corredi cromosomici**, quindi è diploide (2n = 46). Questo significa che possiede due copie di ogni tipo di cromosoma: una ereditata dalla madre e una dal padre.
+
 La **ploidia** indica quanti corredi cromosomici completi possiede una cellula.
 
 Una cellula **aploide** possiede **un solo corredo cromosomico**.
@@ -50,7 +56,7 @@ Ha **23 tipi**, ma ciascun tipo è presente **due volte** (madre e padre).
 Due cromosomi dello stesso tipo vengono chiamati **cromosomi omologhi**.
 
 Per aploidi e diploidi si riferisce al numero di cromosomi presenti all'interno di una cellula.
-Per apolidi si ha un singolo set di cromosomi, mentre per diploidi si un doppio set di cromosomi.
+Per aploidi si ha un singolo set di cromosomi, mentre per diploidi si un doppio set di cromosomi.
 Nel nostro corpo sono presenti delle cellule sessuali chiamati gameti e sono aploidi quindi hanno n numero di cromosomi. Nel corpo umano le cellule sessuali hanno n= 23 cromosomi ( spermatozoi e uovo), dalla loro unione creano una cellula diploide definito zigote, ogni cromosoma del madre e del padre si accoppiano.
 ogni cellula somatica nel corpo umano sono sempre diploidi 
 
@@ -139,7 +145,7 @@ Alla fine di ogni divisione cellulare, i telomeri si accorciano gradualmente che
 Possono rappresentare come un orologio biologico che indica fino a quante volte può avvenire la divisione cellulare.
 Quando i telomeri diventano troppo corti, la cellula capisce di essere vecchia, smette di dividersi (**senescenza**) ed entra in morte programmata (**apoptosi**). Per questo i telomeri funzionano da vero e proprio "orologio biologico".
 
-lcune cellule hanno bisogno di dividersi all'infinito senza invecchiare mai, come le **cellule staminali** o le **cellule tumorali**.
+Alcune cellule hanno bisogno di dividersi all'infinito senza invecchiare mai, come le **cellule staminali** o le **cellule tumorali**.
 Queste cellule possiedono un enzima chiamato **telomerasi**.
 La sua funzione è quello di ricostruire il DNA telomerico che viene perso dopo ogni duplicazione, impedendo la senescenza della cellula.
 
@@ -147,7 +153,7 @@ La sua funzione è quello di ricostruire il DNA telomerico che viene perso dopo 
 
 La cromatina è formata da nucleosomi, ottamero istonico e DNA linker.
 
-Il nucleosoma non sono semplici contenitori di DNA ma sono veri e regolatori dell'espressione genica.
+I nucleosomi non sono semplici contenitori di DNA ma sono veri e propri regolatori dell'espressione genica.
 Il DNA sottoforma di nucleosoma assume una struttura detta **fibra da 10 nm**. 
 Questa struttura è la cromatina che esiste normalmente nella cellula
 Tramite l'istone H1 può compattarsi ulteriormente,  assumendo una struttura detta fibra d a 30 nm con due modelli principali:
@@ -494,18 +500,31 @@ Quando i microsatelliti si espandono eccessivamente all'interno di regioni codif
 ## 6.3 Sequenze ripetute intersperse ( LINE, SINE e retrovirus )
 
 
-Le sequenze intersperse sono sparse in punti diversi del genoma.
-Nel genoma umano una grande parte di queste sequenze deriva da elementi trasponibili, cioè sequenze che nel corso dell'evoluzione sono state in grado di copiare e inserire sé stesse in nuove posizioni.
+Sono sequenze di DNA presenti in molte copie, distribuite in diverse posizioni del genoma.  
+  
+Alcune possono spostarsi o creare nuove copie di sé attraverso un processo chiamato retrotrasposizione.  
+  
+Il meccanismo è:  
+* Una sequenza di DNA viene trascritta in RNA.  
+* L'RNA viene convertito nuovamente in DNA grazie alla trascrittasi inversa.  
+* La nuova copia di DNA viene inserita in un'altra posizione del genoma.  
+  
+Quindi non si sposta necessariamente la sequenza originale: viene creata una nuova copia.
 
 *retrotrasposizione*  $\rightarrow$  Da RNA a DNA tramite l'enzima trascrittasi inversa
-
-Una sequenza di DNA viene trascritta in RNA; l'RNA viene utilizzato per creare una nuova copia di DNA, che può essere inserita in un'altra posizione del genoma.
 
 Le tre principali classi di sequenze ripetute interperse nel genoma umano sono:
 
 **1.   LINE (Long Interspersed Nucleare Elements )**
-LINE è autonomo cioè possiede le informazioni necessarie per produrre alcune delle proprie proteine tramite due geni : uno codificante per una endonucleasi e uno per una trascrittassi inversa.
-Il più diffiuso è **LINE-1**. La maggior parte delle copie di LINE-1 è inattiva. Possono causare mutazioni, inserendosi in geni o regioni regolative, inferendo con la loro funzione.
+I LINE sono elementi autonomi perché contengono le informazioni necessarie per produrre le proteine che servono alla loro retrotrasposizione.  
+  
+In particolare, LINE-1 possiede due geni principali:  
+* Endonucleasi: taglia il DNA bersaglio, creando un punto in cui inserire la nuova copia.  
+* Trascrittasi inversa: converte l'RNA in DNA.  
+  
+Il più diffuso è LINE-1, ma la maggior parte delle sue copie nel genoma umano è inattiva.
+Il più diffiuso è **LINE-1**. 
+La maggior parte delle copie di LINE-1 è inattiva. Possono causare mutazioni, inserendosi in geni o regioni regolative, inferendo con la loro funzione.
 Il meccanismo con cui un LINE riesce a fare una nuova copia di sé e inserirla nel DNA viene definita **TPRT**.
 
 
@@ -537,11 +556,14 @@ influenzando la struttura tridimensionale del genoma e l'espressione dei geni vi
 
 Si dividono in 3 classi in base al meccanismo di movimento:
 **1. Trasposoni "taglia e incolla"**
-I trasposoni si spostano tramite l'enzima trasposasi.
-La trasposasi riconosce particolari sequenze presenti alle estremità del trasposone chiamate **TIR** breve sequenze ripetute in orientamento inverso.
-La trasposasi riconosce il TIR, rimuove il trasposone dal sito originale e lo inserisce in un altro punto.
+I trasposoni si spostano tramite l'**enzima trasposasi**.
+La trasposasi riconosce particolari sequenze presenti alle estremità del trasposone chiamate **TIR** breve sequenze ripetute in orientamento inverso nel DNA a cui è presente.
+La trasposasi riconosce il TIR, rimuove il trasposone dal sito originale e lo inserisce in un altro punto del DNA.
 ```
 TIR → [ TRASPOSONE ] ← TIR
+            |    
+---------------------------
+tutto questo è il trasposone e nelle sue estremità si trova TIR
 ```
 
 
@@ -559,5 +581,5 @@ Operano tramite "copia e incolla" con un intermedio a RNA. Dopo la trascrizione,
 Il movimento dei trasposoni può avere conseguenze sul funzionamento dei geni e può anche contribuire a modificare il genoma.
 - **mutagenesi**: l'inserimento casuale in geni o regioni regolative può causare perdita di funzione o malattie
 - **plasticità genomica** possono portare il genoma a cambiare e riorganizzarsi, faccendo comparrire nuovi geni o funzioni, possono favorire la delezioni e traslocazioni 
-- **eevoluzione regolativa** possono diventare promotori, enhancer, silenziatori e insulator
+- **evoluzione regolativa** possono diventare promotori, enhancer, silenziatori e insulator
 - **ruolo strutturale** possono contribuire all'organizzazione e alla struttura dei cromosomi, in particolare nelle regioni centromeriche e telomeriche

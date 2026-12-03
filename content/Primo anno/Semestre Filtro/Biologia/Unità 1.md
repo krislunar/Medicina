@@ -8,22 +8,32 @@ La tassonomia raggruppa tutti gli essere viventi in 3 grandi domini:
 	2. funghi
 	3. piante
 	4. animali
+
 La membrana dei batteri è formata principalmente da fosfolipidi.
 
 ![[Pasted image 20260917173640.png|300]]
+
 Gli eubatteri sono quelli che normalmente vengono definiti **batteri**.
 Sono procarioti quindi non possiedono un vero nucleo.
 Sono organismi:
 - **unicellulari**  formati da una sola cellula
 - **procarioti** non possiedono un vero nucleo delimitato da membrano
+
 Sono compresi anche i batteri patogeni che provocano malattie nell'uomo.
 
 La loro parete cellulare contiene *peptidoglicano* ( detto anche come *mureina* ) 
 Il peptidoglicano è una struttura molto resistente formato da:
-- zuccheri
+- zuccheri: due tipi di zuccheri alternati, chiamati N-acetilglucosamina (NAG) e acido N-acetilmuramico (NAM).
 - piccole catene di amminoacidi
-Ha lo scopo di dare forma e resistenza alla cellula e che la cellula di rompa a causa della *pressione osmotica*.
+
+Ha lo scopo di dare forma e resistenza alla cellula.
+All'interno della cellula batterica c'è una concentrazione di soluti generalmente maggiore rispetto all'ambiente esterno.  
+Di conseguenza, l'acqua tende a entrare nella cellula per osmosi.  
+Questo genera una pressione interna, chiamata *pressione di turgore*, che tende a espandere la membrana cellulare.  
+La parete di peptidoglicano contrasta questa pressione, impedendo alla cellula di gonfiarsi eccessivamente e andare incontro a lisi osmotica (rottura).
+
 Gli antibiotici **β-lattamici**, come le penicilline e le cefalosporine, agiscono proprio sulla costruzione della parete batterica, impedendo agli enzimi batterici di effettuare correttamente i **legami crociati del peptidoglicano**.
+Di conseguenza, la parete cellulare non riesce a formarsi correttamente, perde resistenza e il batterio può andare incontro a lisi osmotica.
 
 Gli eubatteri come detto precedentemente hanno la membrana cellulare costituita da fosfolipidi che hanno la struttura $\boxed{\text{acidi grassi} + \text{glicerolo} \text{ con legami estere}}$ 
 
@@ -32,12 +42,27 @@ Questo processo si chiama trascrizione.
 L'RNA polimerasi degli eubatteri sono costituiti da un numero limitato di subunità proteiche, quindi ha una struttura molto semplice.
 
 
-Gli archeobatteri sono organismi procarioti e *alcuni* sono capaci di vivere in condizioni estreme come 
-- temperature elevate
-- concentrazione elevatissime di slae
-- ambienti molto acidi
-Le loro pareti cellulari non sono costituiti da peptidoglicano, possono avere pareti costituite da materiali diversi come *pseudopeptidoglicano*.
-Le catene isoprenoidi legate al glicerolo tramite **legami etere** costituiscono i **LIPIDI DI MEMBRANA** degli archeobatteri.
+Gli Archea (o archei) sono organismi procarioti, proprio come i batteri.
+
+Questo significa che:
+- Non possiedono un nucleo delimitato da una membrana.
+- Il loro DNA si trova in una regione chiamata nucleoide.
+- Non possiedono organelli delimitati da membrane, come i mitocondri.
+
+Alcuni Archea sono capaci di vivere in ambienti estremi. Per questo vengono chiamati **estremofili**.
+
+Possiamo distinguere:
+- **Termofili**: vivono a temperature elevate.
+- **Alofili**: vivono in ambienti con concentrazioni molto elevate di sale.
+- **Acidofili**: vivono in ambienti molto acidi.
+
+Le loro pareti cellulari non sono costituiti da peptidoglicano, possono avere pareti costituite da materiali diversi come ***pseudopeptidoglicano***.
+I lipidi di membrana degli Archea sono caratterizzati da:
+- Uno scheletro di glicerolo.
+- Catene idrofobiche di natura isoprenoide.
+- Legami etere che collegano le catene isoprenoidi al glicerolo.
+
+Queste caratteristiche conferiscono alla membrana una particolare stabilità chimica e termica, utile anche per vivere in condizioni ambientali estreme.
 
 Hanno un RNA polimerasi più complessa e i loro meccanismi di trascrizione assomigliano a quelli degli eucarioti.
 
@@ -47,11 +72,13 @@ Gli eucarioti possiedono un vero nucleo e diversi organelli delimitati da membra
 
 
 Gli organismi possono essere 
-- eterotrofi : assumono materia organica dall'ambiente 
-- autotrofi: sono capaci di produrre molecole organiche utilizzando sostanze inorganiche. Esistono 2 tipi di autotrofi:
-  1. Fotoautotrofi
+- **eterotrofi** : assumono materia organica dall'ambiente 
+- **autotrofi**: sono capaci di produrre molecole organiche utilizzando sostanze inorganiche. 
+
+Esistono 2 tipi di autotrofi:
+  1. **Fotoautotrofi**
 	Usano la luce come fonte di energia
-2. Chemioautotrofi
+2. **Chemioautotrofi**
 	Ricavano energia attraverso reazioni chimiche utilizzando sostanza inorganiche per fissare il carbonio $CO_2$.
 
 Dal punto di vista evolutivo, gli Archea sono più vicini agli Eukarya che ai Bacteria.
@@ -97,7 +124,7 @@ Le proprietà che garantisce la sopravvivenza, la riproduzione e l'evoluzione, s
 	Gli organismi sono molto organizzati e possiedono strutture complesse. 
 	Sono formate da cellule che lavorano in maniera coordinata
 2. **Metabolismo** 
-	Tutti gli esseri viventi sono caratterizzati da un insieme di reazioni chimiche e biochimiche che permette di utilizzare, trasformare e ottenere energia e materia  dall'ambiente circostante.
+	Tutti gli esseri viventi sono caratterizzati da un insieme di reazioni chimiche e biochimiche che permette di utilizzare, trasformare e ottenere energia e materia dall'ambiente circostante.
 	Il metabolismo include processi anabolici (costruiscono molecole complesse partendo da molecole più semplici) e catabolici (degradano molecole complesse per produrre energia )
 3. **Omeostasi**
 	La capacità di regolare l'ambiente interno, garantendo che le condizioni interne (temperatura, ph e concentrazione di sali e zuccheri ) rimangono compatibili con le attività vitali.
@@ -140,6 +167,7 @@ Promuove la collaborazione tra medici, veterinari ed esperti ambientali per prev
 
 # 5 Virus
 
+I virus sono entità biologiche acellulari, cioè non sono formati da cellule.
 I virus sono costituiti da:
 - proteine
 - acidi nucleinici
@@ -147,6 +175,7 @@ I virus sono costituiti da:
 - carboidrati
 
 Non sono capaci di riprodursi autonomamente infatti per riprodursi fruttano l'*apparato biosintetico* della cellula infetta. Per questo vengono definiti **parassiti endocellulari obbligati**
+*endocellulari* $\rightarrow$ all'interno delle cellule
 
 #### Caratteristiche
 
@@ -163,7 +192,9 @@ Non sono capaci di riprodursi autonomamente infatti per riprodursi fruttano l'*a
 Un virus è formato da
 - un genoma
 - guscio proteico (capisde)
-- rivestimento di grassi (envelope)
+- rivestimento di grassi (envelope o pericapside)
+
+![[Pasted image 20261117115313.png|300]]
 
 Il genoma può essere a **DNA** o **RNA** e varia per struttura, forma (lineare o circolare) e numero di filamenti:
 - **DNA a doppio filamento lineare** $\rightarrow$ Adenovirus
@@ -180,22 +211,34 @@ La polarità indica come la cellula legge l'RNA del virus:
 La struttura esterna è costituita da:
 - **capside** 
 	È l'involucro proteico che protegge il materiale genetico del virus (genoma) ed è composto da unità chiamate **capsomeri**. Può organizzarsi in tre forme principali:
-	- **Simmetria elicoidale**: I capsomeri avvolgono il materiale genetico (acido nucleico) a spirale formando un cilindro. 
+	- **Simmetria elicoidale**: I capsomeri avvolgono il materiale genetico (acido nucleico) a spirale formando un cilindro.
+	  ![[Pasted image 20261117121516.png|200]] 
 	- **Simmetria icosaedrica**: I capsomeri formano una struttura a 20 facce triangolari e 12 vertici. Possono presentare pentametri ai vertici ed esameri sulle facce.
+	  ![[Pasted image 20261117121558.png|200]]
 	- **Simmetria complessa**: Strutture più articolate che non rientrano nelle prime due forme (es. a forma di mattone o con testa e coda).
+	  ![[Pasted image 20261117121643.png|200]]
+
 
 - **envelope**
 	È un ulteriore rivestimento lipidico presente solo in alcuni virus (detti "rivestiti"), derivato dalla membrana della cellula infettata:
 	- Contiene **glicoproteine** (spicole o _spikes_) che il virus usa per agganciarsi ed entrare nelle cellule ospiti.
 	- Essendo fatto di lipidi (grassi), l'envelope viene distrutto da saponi, alcol e detergenti; per questo i virus con envelope sono meno resistenti nell'ambiente rispetto ai **virus nudi** (privi di envelope).
-	- E' presente in molto virus animali soprattutto quelli con simmetria elicoidale.
+	- E' presente in moli virus animali soprattutto quelli con simmetria elicoidale.
+
+
+#### Tipologia di virus
+Esistono moltissimi virus e si distinguono in base a quale organismo infettano:
+- **Virus batterici (batteriofagi):** infettano i batteri.
+- **Virus degli archei:** infettano gli archei.
+- **Virus animali:** infettano le cellule degli animali, compreso l'uomo.
+- **Virus vegetali:** infettano le cellule delle piante.
 
 
 ---
 
 ## 5.1 Le 6 classi di virus animali 
 
-La classificazione di Baltimore classifica i virus in base a come produce l'mRNA.
+La classificazione di Baltimore classifica i virus in base a come produce l'mRNA, quando si riproducono.
 
 1. **dsDNA (DNA a doppio filamento)**: Il DNA entra nel nucleo ed è trascritto in mRNA direttamente dagli enzimi della cellula (es. _adenovirus_, _herpesvirus_).
 2. **ssDNA (DNA a singolo filamento)**: Deve prima essere trasformato in un doppio filamento (dsDNA) per poter produrre mRNA (es. _parvovirus_).
@@ -229,8 +272,10 @@ Il ciclo Litico e ciclo Lisogeno sono le fasi successivi all'infezione di una **
 
 ![[Pasted image 20260918152554.png]]
 
+---
 
 ## 5.3 Ciclo di un virus animale 
+https://chatgpt.com/s/w_6afc3e05770c819180acd3dd3783f23b
 
 Il ciclo si applica ai virus animali non retrovirali. 
 
@@ -255,6 +300,7 @@ Le fasi principali sono:
 		La membrana esterna del virus si fonde direttamente con la membrana della cellula ospite.
 		L'envelope e la membrana cellulare sono fatti di grassi quindi al contatto si fondano insieme. Questo permette al **nucleocapside** di scivolare direttamente all'interno del citoplasma. 
 		*nucleocapside*  $\rightarrow$  nucleo ( insieme dell'acido nucleico definito anche **genoma** ) protetto dal suo capside
+	
 	Avviene poi l'**uncoating** che consiste nella rimozione del capside grazie a enzimi cellulari o virali, esponendo il genoma nel citoplasma o nucleo della cellula.
 
 
@@ -281,6 +327,9 @@ Le fasi principali sono:
 5. **Rilascio delle particelle virali**
 	**Virus nudi**: escono causandone la lisi cellulare
 	**Virus con envelope** escono per gemmazione (budding) dalla membrana. Il virus si spinge contro la membrana della cellula fino a farsi avvolgere da essa, creando una protuberanza che poi si strozza e si stacca. Nella zona dove si trova il virus, la cellula inserisce delle glicoproteine virali ( gli antirecettori del virus ) prodotte durante la fase di sintesi (3.4)
+	La cellula inserisce queste glicoproteine nella propria membrana cellulare, facendole sporgere verso l'esterno.
+	Quando il virus esce per gemmazione, porta con sé una porzione di quella membrana.
+	Quella porzione diventa l'**envelope** del virus e contiene già le glicoproteine virali.
 	La cellula non muore subito ma continua a rilasciare questi virus fino all'esaurimento definitivo.
 
 
@@ -319,7 +368,7 @@ Il genoma retrovirale contiene almeno tre geni principali:
 
 *proteine* $\rightarrow$   matrice MA, capside CA, nucleocapside NC, trascrittasi inversa, proteasi, integrasi   
 
-I retrovirus complessi possiedono altri geni per la regolazione e la patogenesi.
+I retrovirus complessi possiedono altri geni per la regolazione e la patogenesi (processo che provoca una malattia nell'organismo).
 - **Geni Regolatori**: come `tat` e `rev`.
 - **Geni Accessori**: come `nef`, `vif`, `vpu` e `vpr`
 
@@ -347,21 +396,22 @@ I retrovirus complessi possiedono altri geni per la regolazione e la patogenesi.
 
 #### 5.4.1.1    Descrizione più approfondita
 
-*Come avviene la trascrittasi inversa ?* 
-- Usa un **tRNA della cellula ospite come primer** (innesco) per far partire la sintesi del primo filamento di DNA.
-- Ha un'attività **RNAsica** (degrada l'RNA stampo iniziale per poter sintetizzare il secondo filamento di DNA).
+*1. Come avviene la trascrittasi inversa ?* 
+- Usa un **tRNA della cellula ospite come primer** (innesco) per far partire la sintesi del primo filamento di DNA. Utilizza tRNA come stampo.
+- Ha un'attività **RNAsica**, cioè degrada l'RNA stampo iniziale per poter sintetizzare il secondo filamento di DNA, complementare al primo.
 - **Commette molti errori**: non ha un sistema di correzione delle bozze (_proofreading_), il che causa un alto tasso di mutazioni (motivo per cui virus come HIV cambiano continuamente e sfuggono ai farmaci/vaccini).
 
-*Come avviene la trascrizione ?*
+*2. Come avviene la trascrizione ?*
 Durante la sintesi del DNA si duplicano due regioni estreme ($U3$ e $U5$), formando le **LTR (Long Terminal Repeats)** ai due capi del DNA provirale.
 ![[Pasted image 20260919114216.png]]
 Le LTR sono fondamentali perché agiscono come **promotori ed enhancer** (interruttori genetici) che permettono sia ai fattori della cellula che alle proteine virali di attivare la trascrizione del virus.
-
+Quando il DNA entra nel nucleo, si integra nel DNA della cellula ospite, prendendo poi il nome di **provirus**. Viene letto dalla cellula attraverso la trascrizione
 
 *Come avviene l'assemblaggio?*
-- Le proteine Env vanno alla membrana via Golgi, mentre il virione incorpora le proteine e il genoma.
-- L'azione della **proteasi virale** è cruciale: taglia le lunghe catene poliproteiche per trasformare la particella virale da immatura a funzionale e infettiva.
-
+- Le proteine Env vanno alla membrana via Golgi per essere incorporate nell'envelope quando il virus uscirà dalla cellula, mentre il virione incorpora le proteine e il genoma.
+-  Il virus appena uscito non è ancora completamente funzionante.
+   L'azione della **proteasi virale** taglia lunghe catene di proteine (poliproteine) in proteine più piccole e funzionali.
+   Questo processo si chiama **maturazione**: permette al virus di diventare maturo e capace di infettare altre cellule.
 
 
 > [!info] HIV
@@ -373,6 +423,9 @@ I retrovirus oncogeni si dividono in:
 - **Con v-onc**: Virus che portano direttamente un oncogene virale mutato, causando tumori rapidi.
     
 - **Senza v-onc**: Virus che si integrano vicino a un **proto-oncogene cellulare (c-onc)** alterandone la regolazione e causando tumori a lenta insorgenza.
+
+I **proto-oncogeni** sono geni normalmente presenti nelle nostre cellule, che hanno il compito di stimolare e regolare la crescita e la divisione cellulare. Se vengono alterati possono diventare troppo attivi, trasformandoli in oncogeni.
+
 
 ### 5.4.2 Modalità di Entrata e uscita
 
@@ -394,7 +447,7 @@ I retrovirus oncogeni si dividono in:
 
 #### **Virus oncogeni a DNA**
 
-Non usano la trascrittasi inversa; hanno già un genoma a DNA e causano la trasformazione tumorale bloccando direttamente le proteine cellulari che frenano la divisione (come $p53$ e $pRb$):
+Non usano la trascrittasi inversa; hanno già un genoma a DNA e causano la trasformazione tumorale bloccando direttamente le proteine cellulari che frenano la divisione o che controllano che il DNA non sia danneggiato (come $p53$ e $pRb$):
 
 - **Papillomavirus umano (HPV)**: Associato a tumori della cervice uterina, orofaringe e ano.
     
@@ -415,9 +468,9 @@ Si dividono in due sottocategorie con meccanismi completamente diversi:
 #### **Cause**
 I virus possono causare tumori attraverso due vie:
 
-1. **Meccanismo Diretto**: Il virus altera direttamente i geni di controllo cellulare mediante integrazione del genoma (retrovirus) o blocco delle protezioni antitumore (HPV).
+1. **Meccanismo Diretto**: Il virus altera direttamente i geni di controllo cellulare (controllano la crescita e divisione cellulare) mediante integrazione del genoma (retrovirus) o blocco delle protezioni antitumore (HPV).
 
-2. **Meccanismo Indiretto**: Il virus rimane presente a lungo (persistenza) e causa **infiammazione cronica** continua; il tessuto continua a rigenerarsi per riparare il danno e questo elevato ricambio cellulare aumenta il rischio di mutazioni casuali (es. HCV ed HBV)
+2. **Meccanismo Indiretto**: Il virus provoca un'infezione che persiste per molti anni, causando un'infiammazione cronica; il tessuto continua a rigenerarsi per riparare il danno e questo elevato ricambio cellulare aumenta il rischio di mutazioni casuali (es. HCV ed HBV)
 
 ---
 ---
@@ -426,6 +479,7 @@ I virus possono causare tumori attraverso due vie:
 
 ![[Pasted image 20260919121312.png]]
 ## 6.1 Struttura
+
 - Le cellule procariotica sono rivestite da una **membrana cellulare**.
 - All'esterno della membrana cellulare è presente invece la **parete cellulare**, costituita da peptidoglicano che protegge la cellula dagli stress osmotici dell'ambiente extracellulare.
 - ***nucleoide*** $\rightarrow$  regione cellulare nella quale è presente il materiale genico della cellula procariote, è rappresentato da DNA a doppia elica, che associato ad alcune proteine costituisce un cromosoma di forma circolare. Non è delimitato da una membrana
@@ -439,7 +493,7 @@ Funzioni:
  **funzione strutturale e morfologica**
 - dà la forma alla cellula
 - separa l'ambiente intracellulare da quello extracellulare
-- protegge dagli insulti extracellular
+- protegge dagli insulti extracellulare
 - sostiene la cellula
 
 **funzione di compartimentalizzazione**
@@ -457,7 +511,7 @@ E' costituito da 4 componenti principali che si organizzano secondo il modello a
 **1) Fosfolipidi**
 - costituiscono la componente principale della membrana cellulare.
 - Sono disposti formando un doppio strato fosfolipidico, le teste polari sono rivolte sia verso l'ambiente intracellulare che extracellulare, mentre le code apolari sono rivolte verso l'interno della membrana. 
-- Questa struttura permette che solo le sostanze apolari possano passare direttamente attraverso la membrana.
+- Questa struttura permette che solo le **sostanze apolari** possano passare direttamente attraverso la membrana.
 
 **2) proteine**
 - Contiene più tipi di proteine.
@@ -472,13 +526,14 @@ E' costituito da 4 componenti principali che si organizzano secondo il modello a
 - Ad *alte temperature* restringe i movimenti dei fosfolipidi, aumentando la rigidità della membrana
 - La fluidità aumenta all'aumentare della quota di acidi grassi insaturi presenti nella membrana
 
-**4) Carboidrati**
+**4) Carboidrati / Glucidi / Zuccheri**
 - Si trovano sul versante extracellulare della membrana legati covalentemente a proteine (glicoproteine) e a lipidi (glicolipidi).
 - Svolgono funzioni di adesione intercellulare e  di riconoscimento
 *versante* $\rightarrow$ indica la superficie di una membrana orientata verso un determinato ambiente 
 
 La membrana plasmatica viene definita asimmetrica, poichè la composizione proteica e lipidica del monostrato interno è differente a quello esterno.
 La membrana può ripiegarsi verso l'interno della cellula per formare delle strutture **mesosomi**.
+![[Pasted image 20261117174821.png|150]]
 I mesosomi si ripiegano verso l'interno, rientrando nel citoplasma come una spirale.
 I batteri non avendo organelli interni, utilizzano queste pieghe:
 - produrre energia
@@ -490,9 +545,10 @@ E' costituito da peptidoglicano.
 Ha la funzione di dare la forma e proteggere dalla lisi osmotica.
 Formata da monomeri alternati di due zuccheri $NAM$ ($N- acetilmuramico$ ) e $NAG$ ($N-acetilglucosamina$) uniti in catene polimeriche.
 Le catene parallele di NAM - NAG sono legate tra loro da legami amminoacidi.
-Nei Gram- positivi i legami avvengono direttamente un *ponte pentaglicinico*
-Nei Gram-negativi il legame è diretto e coinvolge l'*acido meso-diaminopilmelico*.
-Gli enzimi detti PBP catalizzano la formazione di questi legami crociati tra le catene peptidiche.
+Esistono due gruppi di batteri, distinti in base alla struttura della loro parete cellulare: Gram-positivi e Gram-negativi.
+Nei **Gram- positivi** i legami avvengono direttamente un ***ponte pentaglicinico***
+Nei **Gram-negativi** il legame è diretto e coinvolge l'***acido meso-diaminopilmelico*.**
+Gli enzimi detti **PBP** catalizzano la formazione di questi legami crociati tra le catene peptidiche.
 Gli antibiotici **$\beta$-lattamici** (es. penicillina) inibiscono gli enzimi **PBP/transpeptidasi**.    
 Senza legami crociati, la parete del batterio diventa fragile e instabile: sotto pressione osmotica il batterio assorbe acqua ed esplode (**lisi cellulare**).
 
@@ -517,9 +573,9 @@ $\boxed{\text{1)   Capsula}}$
 	- ***favorisce l'adesione***
 	La capsula è appiccicosa e aiuta il batterio ad attaccarsi ai tessuti dell'ospite o a superfici artificiali (es. protesi, cateteri)
 	- ***partecipa alla formazione del biofilm*** 
-	Il *biofilm* è un'organizzazione tridimensionale polisaccardica che ingloba più cellule batteriche proteggendole da antibiotici e immunità.
+	Il *biofilm* è un'organizzazione tridimensionale polisaccardica che ingloba più cellule batteriche proteggendole da antibiotici e immunità. Permette ai batteri di vivere insieme e proteggersi dalle difese dell'organismo e dagli antibiotici.
 	Nel *biofilm* si trovano le **cellule persister**, cellule dormienti a bassissimo metabolismo, sopravvivono ai farmaci rimanendo inaccessibili, siccome gli antibiotici funzionano principalmente sui batteri che crescono e sono attivi
-	Le infezioni da biofilm (come quelle che si formano sulle protesi articolari o valvole cardiache) sono difficilissime da curare solo con le pillole. Spesso richiedono interventi tempestivi o, se diventano croniche, la rimozione chirurgica della protesi infetta.
+	Le infezioni da biofilm (come quelle che si formano sulle protesi articolari o valvole cardiache) sono difficilissime da curare solo con le pillole. Spesso richiedono interventi tempestivi o, se diventano croniche, la rimozione chirurgica della protesi infetta. Questo è dovuto al fatto che sono difficili da eliminare.   
 
 
 $\boxed{\text{ 2)  Pili   }}$
@@ -544,7 +600,7 @@ Il flagello è una struttura proteica allungata usata per il movimento (locomozi
 	- L- ring - P ring - MS ring - C Ring
 - uncino (hook) il giunto
 - filamento: l'elica che gira, fatta di proteina flagellina ( Antigene H)
-![[Pasted image 20260921095311.png|200]]
+![[Pasted image 20260921095311.png|300]]
 
 Il batterio utilizza il flagello per nuotare e muoversi verso il *chemiotassi positiva* (cibo) o per allontanarsi da *chemiotassi negativa* (sostanza tossiche ).
 
@@ -637,7 +693,7 @@ L'HGT è il **motore della sopravvivenza e dell'adattabilità batterica** rispet
 2. **Diffusione dell'Antibiotico-Resistenza**: I geni di resistenza si trovano spesso su **plasmidi R** facilmente scambiabili per coniugazione (creando i **superbatteri**).
     
 3. **Plasticità del Genoma**:
-    
+    Riguarda la variabilità genomica dei batteri, cioè il fatto che batteri appartenenti alla stessa specie possono avere genomi non identici.
     - **Core genome**: Geni essenziali condivisi da _tutti_ i ceppi di una specie (funzioni vitali di base).
         
     - **Pan-genome**: Tutti i geni presenti in _almeno uno_ dei ceppi della specie, continuamente arricchito dall'HGT.
@@ -656,7 +712,7 @@ L'HGT è il **motore della sopravvivenza e dell'adattabilità batterica** rispet
 Il dominio degli eucarioti viene suddiviso in quattro regni diversi:
 - **protisti** sono gli eucarioti più antichi e rappresentano una classe eterogenea di organismi unicellulari, sia autotrofi che eterotrofi
 - **funghi** possono essere sia organismi unicellulari che pluricellulari. Alcuni sono patogeni per l'uomo, altri sono commestibili o addirittura utilizzati per ricavarne antibiotici (*penicilline*).
-  Si nutrono assorbendo sostanze organiche dall'esterno.
+  Si nutrono assorbendo sostanze organiche dall'esterno. Sono eterotrofi però non mangiano cibo ma lo assorbono.
   
 - **piante** sono eucarioti multicellulari autotrofi, capaci di fare la fotosintesi clorofilliana, processo attraverso cui sfruttano i raggi solari per sintetizzare le proprie molecole organiche
 - **animali** sono eucarioti multicellulari eterotrofi, dunque devono nutrirsi di altri organismi per ottenere le molecole organiche necessarie alle loro funzioni.
@@ -672,7 +728,9 @@ La cellula è costituita da:
 
 **membrana cellulare**: 
 Limita e racchiude al suo interno il citoplasma.
+**citoplasma**
 Il citoplasma è formato da una parte fluida detta *citosol* e dagli organuli cellulari.
+**citosol**
 Il citosol è costituita da acqua e soluti utili alla cellula come glucosio e amminoacidi. 
 
 
@@ -688,7 +746,7 @@ Comprende:
  - Vescicole (endocitiche ed esocitiche)
  - Membrana nucleare
 
-#### ***Come si originano ?***
+#### ***Come si originano le cellule eucariote (soprattutto il sistema di membrane interne) ?***
 
 Per spiegare la loro origine esistono due modelli:
 
@@ -710,9 +768,16 @@ Permette di controllare finemente i processi metabolici, coordinare la sintesi e
 
 La membrana cellulare esterna ha iniziato a piegarsi verso l'interno (**invaginazione**) avvolgendo il materiale genetico (DNA). 
 Queste pieghe si sono poi chiuse formando un **involucro nucleare doppio e poroso**.
-
+1. **Prima:** il DNA è libero nel citoplasma.
+2. **Dopo:** la membrana forma delle pieghe che circondano il DNA.
+3. **Infine:** le pieghe si chiudono attorno al DNA, formando una membrana che lo separa dal citoplasma: l'involucro nucleare.
+![[Pasted image 20261118094159.png]]
 Ha separato lo spazio in cui avviene la **trascrizione** (la copia del DNA in RNA dentro il nucleo) dallo spazio della **traduzione** (la produzione di proteine nel citoplasma). Questo rende il controllo e la regolazione dei geni molto più efficiente e preciso.
 
+**citoplasma** comprende tutto ciò che si trova tra la membrana plasmatica e il nucleo:
+- citosol : liquido
+- organuli : mitocondri, RE e apparato di Golgi
+- ribosomi
 
 ## 8.4 Formazione dell'endosimbiosi per la generazione dei mitocondri
 
@@ -721,7 +786,9 @@ Ha separato lo spazio in cui avviene la **trascrizione** (la copia del DNA in RN
 
 Questo processo spiega come un batterio sia "diventato" l'organello responsabile dell'energia cellulare (Teoria dell'Endosimbiosi):
 
-Un **archeobatterio** (la cellula ospite) ha inglobato un **$\alpha$-proteobatterio aerobio** (un batterio capace di usare l'ossigeno).
+L'**endosimbiosi** è una relazione in cui un organismo vive all'interno di un altro organismo, traendo vantaggio da questa convivenza.
+
+Un **archeobatterio** (la cellula ancestrale ospite) ha inglobato un **$\alpha$-proteobatterio aerobio** (un batterio capace di usare l'ossigeno).
 
 Il batterio non è stato digerito, ma è rimasto vivo dentro la cellula:
 - **Il batterio** forniva alla cellula tantissima energia sotto forma di **ATP** mediante la respirazione cellulare.
@@ -730,6 +797,8 @@ Il batterio non è stato digerito, ma è rimasto vivo dentro la cellula:
 Quel batterio interno si è evoluto diventando l'attuale **mitocondrio**.
 
 #### **Prove a sostegno della teoria dell'endosimbosi**
+
+*Qui si parla della similarità della struttura dell'attuale mitocondrio*
 
 **1.  Doppia Membrana**: La membrana _interna_ è quella originale del batterio, mentre quella _esterna_ è la vescicola formata dalla cellula ospite al momento dell'inglobamento.
     
@@ -812,6 +881,8 @@ Il carbonio è fondamentale in quanto può formare quattro legame covalenti stab
 
 
 ## 9.2 Molecole Biologiche
+
+*sostanza organiche* $\rightarrow$ hanno Carbonio legato a Idrogeno
 
 Le principali molecole biologiche sono organizzate in quattro classi:
 - **carboidrati**
@@ -1033,7 +1104,8 @@ La reazione opposta prende il nome di **idrolisi** che rompe il legame con l'uti
 La reazione idrolisi avviene costantemente all'interno dell'intestino per digerire le macromolecole liberando i rispettivi monomeri.
 ![[Pasted image 20260922171938.png]]
 
-**Disaccaridi più importanti**: Saccarosio (zucchero da cucina) - maltosio - lattosio
+**Disaccaridi più importanti**: 
+Saccarosio (zucchero da cucina) - maltosio - lattosio
 Il saccarosio è formato da $\alpha$-glucosio e $\beta$-fruttosio.
 Il maltosio è formato da due molecole di $\alpha$-glucosio.
 Il lattosio è formato da $\beta$-glucosio e $\beta$-galattosio.
@@ -1054,14 +1126,14 @@ I polisaccaridi sono formati da 10 o più monosaccaridi. Si dividono in:
 I tre omopolisaccaridi principali sono fatti tutti esclusivamente di glucosio, ma hanno proprietà diverse a causa del tipo di legame glicosidico:
 
 $\boxed{\text{Amido}}$
-Ha una funzione di riserva energetica del mondo vegetale.
+Ha una funzione di riserva energetica del mondo **vegetale**.
 E' costituito da 
 - **amilosio** è una catena lineare e non ramificata di molecole di glucosio che sono uniti da legami $\alpha(1\rightarrow 4)$, cioè il carbono anomerico del primo monosaccaride e il C in posizione 4
-- **amilopectina** è una macromolecola rramificate con legami lineari **$\alpha(1 \rightarrow 4)$** e punti di ramificazione **$\alpha(1 \rightarrow 6)$**.
+- **amilopectina** è una macromolecola ramificate con legami lineari **$\alpha(1 \rightarrow 4)$** e punti di ramificazione **$\alpha(1 \rightarrow 6)$**.
 
 
 $\boxed{ Glicogeno }$
-Ha una funzione di riserva energetica del mondo animale.
+Ha una funzione di riserva energetica del mondo **animale**.
 Nell'uomo si accumula nel fegato (cellule epatiche) e nei muscoli scheletrici. 
 Ha una struttura molto simile all'amido quindi ha legami $\alpha(1 \rightarrow 4)$ e $\alpha(1 \rightarrow 6)$, ma presenta una quantità molto maggiore di ramificazioni.
 
@@ -1098,6 +1170,10 @@ Gli oli e i grassi sono costituiti da molecole **trigliceridi**, formati da
 - una molecola di *glicerolo* alla quale sono legate 
 - tre molecole di *acidi grassi saturi* o *insaturi*  
 - tramite legami **esterei**.
+
+***legame esterei** sono legami formati da un gruppo carbossilico e un gruppo ossidrilico*
+***glicerolo** è formata da 3 atomi di carbonio e ogni carbonio è legato a OH*
+
 Avviene tramite reazione di condensazione, rilasciando 3 molecole d'acqua $H_2O$ .
 Si trovano negli **adipociti** (cellule del tessuto adiposo negli animali).
 
@@ -1117,9 +1193,9 @@ A temperatura ambiente si presentano allo stato liquido.
 Si trovano nei vegetali come olio di oliva
 
 
-- **Oli**: Hanno catene **insature o poliinsature** (con doppi legami), punto di fusione **basso** e stato **liquido** a temperatura ambiente.
-    
-- **Grassi**: Hanno catene **sature** (solo legami singoli), punto di fusione **alto** e stato **solido** a temperatura ambiente.
+**Oli**: Hanno catene **insature o poliinsature** (con doppi legami), punto di fusione **basso** e stato **liquido** a temperatura ambiente.
+ 
+ **Grassi**: Hanno catene **sature** (solo legami singoli), punto di fusione **alto** e stato **solido** a temperatura ambiente.
 
 
 
@@ -1234,7 +1310,7 @@ L'mRNA eucariotico è costituito da 5 parti fondamentali dove ognuna con un ruol
 **1. cappuccio al 5'**
 E' una 7-metilguanosina attaccata all'inizio dell'mRNA.
 Serve a proteggere l'mRNA dalla degradazione e aiutare il ribosoma a riconoscere dove deve iniziare a leggere.
-
+*7-metilguanosina è la guanina alla quale viene aggiunto un gruppo meitle ( $-CH_3$ )*
 
 **2.  Regione 5' UTR ( UnTranslated Region )**
 È una zona non tradotta, cioè non contiene codoni per la proteina.
@@ -1276,7 +1352,7 @@ L'ncRNA ***regolatori*** regolano l'espressione genica a vari livelli:
     
 - **piRNA (piwi-interacting RNA)**: Espressi nelle cellule germinali, bloccano la trasposizione dei trasposoni garantendo l'integrità del genoma.
 
-#### ltri ncRNA menzionati:
+#### Altri ncRNA menzionati:
 - **Y RNA**: Coinvolti nella replicazione del DNA.
 - **TERC**: La componente a RNA della telomerasi.
 - **RNA guida (gRNA)**: Usato nei sistemi batterici CRISPR.
@@ -1296,7 +1372,7 @@ Gli amminoacidi hanno una struttura di base comune:
 - un gruppo carbossilico ( $-COOH$ )
 - un idrogeno ( $H$ )
 - una catena laterale variabile ( $R$ )
-
+![[Pasted image 20261118155155.png|250]]
 In base alle proprietà chimiche del gruppo R, gli amminoacidi si suddividono in tre classi principali:
 
 $\boxed{\text{ Amminoacidi Neutri }}$ 
@@ -1323,13 +1399,21 @@ Il legame $C-N$ è un legame covalente.
 Ha una parziale natura di doppio legame a causa della risonanza degli elettroni tra l'ossigeno del carbonile e l'azoto amminico.
 Il legame è rigido e planare e impedisce la rotazione dei due atomi coinvolti intorno al legame stesso.
 
+| Gruppo                   | Amminoacidi                                                                                 |
+| ------------------------ | ------------------------------------------------------------------------------------------- |
+| Apolari (idrofobici)     | Glicina, Alanina, Valina, Leucina, Isoleucina, Metionina, Prolina, Fenilalanina, Triptofano |
+| Polari non carichi       | Serina, Treonina, Cisteina, Asparagina, Glutammina, Tirosina                                |
+| Acidi (carica negativa)  | Acido aspartico, Acido glutammico                                                           |
+| Basici (carica positiva) | Lisina, Arginina, Istidina                                                                  |
 
 ### 10.4.2 Proteine
 
 Le catene di amminoacidi si classificano in 3 gruppi principali in base al numero di amminoacidi legati insieme:
-- oligopeptidi: \[2- 20] amminoacidi
-- peptidi: \[20-100] amminoacidi
-- proteine: \[100- 1000+ ]
+- **Dipeptide:** formato da 2 amminoacidi.
+- **Tripeptide:** formato da 3 amminoacidi.
+- **oligopeptidi**: \[2- 20] amminoacidi
+- **peptidi**: \[20-100] amminoacidi
+- **proteine**: \[100- 1000+ ]
 
 Le proteine svolgono ruoli fondamentali:
 - catalizzatori biologici (_enzimi_)
@@ -1409,12 +1493,14 @@ La *denaturazione proteica* è un processo dannoso in cui una proteina perde la 
 
 Gli **enzimi** sono catalizzatori biologici (quasi sempre proteine globulari) che aumentano la velocità delle reazioni chimiche abbassandone l'energia di attivazione, **senza essere consumati** e **senza alterare l'equilibrio chimico della reazione** (modificano la _cinetica_, non la _termodinamica_). Un esempio classico è la **lattasi**, l'enzima che scinde per idrolisi il lattosio in D-glucosio e D-galattosio.
 
-Se un enzima necessita di una componente non proteica per funzionare ma possiede solo la sua catena amminoacidica, questa parte proteica prende il nome di **apoenzima** ed è inattiva. Per attivarsi e trasformarsi in **oloenzima**, l'apoenzima ha bisogno di un componente non proteico:
+Se un enzima necessita di una componente non proteica per funzionare ma possiede solo la sua catena amminoacidica, questa parte proteica dell'enzima prende il nome di **apoenzima** ed è inattiva. Per attivarsi e trasformarsi in **oloenzima**, l'apoenzima ha bisogno di un componente non proteico:
 
-- Se si tratta di un componente inorganico (di solito **ioni metallici** come $\text{Mg}^{2+}$ o $\text{Fe}^{2+}$), viene chiamato **cofattore**.
+- Se si tratta di un componente inorganico (non ha carbonio) di solito **ioni metallici** come $\text{Mg}^{2+}$ o $\text{Fe}^{2+}$, viene chiamato **cofattore**.
+    $$\text{ Apoenzima + Cofattore = Oloenzima }$$
     
-- Se si tratta di una molecola **organica complessa** (spesso derivata dalle vitamine, come NAD o FAD), prende il nome di **coenzima**.
-    
+- Se si tratta di una molecola **organica complessa** ( ha una catena di carbonio legato all'idrogeno ) ,spesso derivata dalle vitamine, come NAD o FAD, prende il nome di **coenzima**.
+	$$\text{ Apoenzima + Coenzima = Oloenzima }$$
+
 
 La molecola specifica su cui agisce l'enzima è detta **substrato**. Il substrato si lega a una precisa cavità dell'enzima chiamata **sito attivo**, all'interno della quale si trovano anche i cofattori o i coenzimi pronti a facilitare la rottura o la formazione dei legami chimici.
 
@@ -1446,7 +1532,7 @@ La cellula attacca il gruppo fosfato tramite l'enzima **chinasi** mentre se la c
 Viene attaccato specificato in un punto specifico della proteina che è *serina*, *treonina* e *tirosina*. Non viene attaccato in tutte e 3 punti ma solo ad uno di loro.
 Permette alla cellula di regolare rapidamente l'attività delle proteine.
 Con l'aggiunta di un gruppo fosfato vengono modificate anche le proprietà chimiche della proteina tra cui la sua carica, può modificare anche la sua conformazione cioè la sua forma tridimensionale.
-La fosforilazione può modificare l'attività della proteina, attivandolo o inibendolo. 
+La fosforilazione può **modificare l'attività della proteina**, attivandolo o inibendolo. 
 
 
 $\boxed{\text{ ACETILAZIONE  }}$
@@ -1467,7 +1553,7 @@ La glicosilazione prende due nomi in base a dove viene attaccato lo zucchero
 - **N-glicosilazione** lo zucchero viene legato all'asparagina
 - **O-glicosilazione** lo zucchero viene legato all'ossigeno presente nel gruppo di serina o treonina
 Può influenzare la struttura, la stabilità e il riconoscimento.
-Le catene di zucchero aiutano la proteina a ripiegarsi correttamente e la proteggono dalla degradazione.
+Le catene di zucchero aiutano la proteina a **ripiegarsi correttamente e la proteggono dalla degradazione.**
 
 $\boxed{\text{ LIPIDAZIONE  }}$
 La cellula aggiunge una componente lipidica. Questa modificazione viene chiamata **lipidazione**
@@ -1508,6 +1594,7 @@ Viene aggiunto un gruppo metile ($-\text{CH}_3$) sugli amminoacidi **lisina** o 
 $\boxed{\text{ Formilazione, nitrilazione, carbamilazione  }}$
 Modificazioni che avvengono quando la cellula si trova in condizioni di stress ossidativo o infiammazione cronica 
 
+---
 # 11  Metabolismo
 
 Il metabolismo è l'insieme di tutte le reazioni chimiche che avvengono nella cellula.

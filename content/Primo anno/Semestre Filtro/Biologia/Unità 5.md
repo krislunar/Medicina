@@ -60,7 +60,6 @@ La **fluidità** permette alla membrana di modificare la propria forma e di part
 
 Per esempio l'endocitosi, l'esocitosi e fagocitosi.
 
-La membrana si ripiega verso l'interno, ingloba materiale presente all'esterno e forma una vescicola che entra nella cellula.
 
 ![[Pasted image 20261013124911.png|400]]
 La membrana si ripiega verso l'interno, ingloba materiale presente all'esterno e forma una vescicola che entra nella cellula.
@@ -100,7 +99,7 @@ I due foglietti non possiedono la stessa composizione molecolare.
 Il foglietto rivolto verso il citoplasma ( liquido intracellulare ) può contenere proporzioni diverse di fosfolipidi rispetto al foglietto rivolto verso l'esterno. Questo è dovuto al fatto che svolgono funzioni differenti.
 ![[Pasted image 20261014120133.png]]
 I fosfolipidi possono muoversi lateralmente nel proprio foglietto, rimanendo sempre nella stessa zona. Per esempio, un fosfolipide può spostare da destra a sinistra e viceversa. 
-Però se il fosfolipide volesse passare dal foglietto esterno a quello interno, deve attraversare lo spessore della membrana, però c'è un problema il fosfolipide però è costituito da una testa idrofobica. La testa idrofobica dovrebbe attraversare la regione centrale della membrana che è incompatibile con essa, richiedendo molta energia.
+Però se il fosfolipide volesse passare dal foglietto esterno a quello interno, deve attraversare lo spessore della membrana, però c'è un problema il fosfolipide però è costituito da una testa idrofila. La testa idrofila dovrebbe attraversare la regione centrale della membrana che è incompatibile con essa, richiedendo molta energia.
 Il passaggio spontaneo da un foglietto all'altro, viene chiamato **flip-flop**. 
 ![[Pasted image 20261014114827.png|250]]
 
@@ -109,14 +108,14 @@ La cellula utilizza proteine specializzate che facilitano il trasferimento dei f
 - **Floppasi** trasferisce fosfolipidi dal foglietto interno a quello esterno
 - **Scramblasi** facilita il passaggio in entrambe le direzioni, rimescolando i lipidi e riducendo l'asimmetria 
 
-Senza questi enzimi aiutano proprio il flip-flop, senza di essi il flip flop avviene molto raramente.
+Questi enzimi aiutano proprio il flip-flop, senza di essi il flip flop avviene molto raramente.
 
 I fosfolipidi che compongono la membrana plasmatica possono essere diversi tipi come la ***fosfatidilserina***.
 La fosfatidilserina è presente soprattutto nel foglietto **interno**, quello rivolto verso il citoplasma.
 Durante l'apoptosi, cioè la morte cellulare programmata, la distribuzione dei fosfolipidi della membrana cambia.
 
 Le *scramblasi* possono diventare attive e favorire il passaggio della fosfatidilserina dal foglietto interno a quello esterno. Vengono ridotte anche alcuni meccanismi che mantengono la fosfatidilserina all'interno.
-La fosfatidilserina diventa visibile sulla superficie esterna della cellula per fare da segnala che aiuta i fagociti a riconoscere la cellula in apoptosi.
+La fosfatidilserina diventa visibile sulla superficie esterna della cellula per fare da segnale che aiuta i fagociti a riconoscere la cellula in apoptosi.
 I fagociti sono cellule capaci di inglobare altre cellule e di degradarle.
 Questo segnale viene chiamato **eat-me signal**
 ![[Pasted image 20261014120621.png|300]]
@@ -259,10 +258,10 @@ Se i canali per il sodio sono chiusi, la membrana è relativamente meno permeabi
 La *direzione*, cioè dall'esterno all'interno e viceversa, dipende sempre dal *gradiente di concentrazione* e *gradiente elettrico*.
 
 *Esempio*
-A riposo la membrana di molti neuroni è più permeabile al potassi $K^+$ che al sodio $Na^+$.
+A riposo la membrana di molti neuroni è più permeabile al potassio $K^+$ che al sodio $Na^+$.
 Quindi $K^+$ tende ad uscire seguendo il proprio gradiente di concentrazione. 
 L'interno è negativo, l'uscita di $K^+$ lo rende più negativo, quindi la differenza elettrica che si crea, tende ad attirare il potassio verso l'interno, raggiungendo una condizione di equilibrio.
-Questo processo viene chiamato **pompa sodio-potassio**.
+Questo processo viene chiamato **potenziale di equilibrio del potassio.**.
 
 ## 2.2   Trasporto attivo
 
@@ -465,7 +464,6 @@ Molti neuroni a riposo hanno il potenziale di membrana a $-70 \text{ mV}$.
 A ogni ciclo dalla cellula escono 3 ioni positivi ed entrano 2 ioni positivi, quindi il risultato è che ne esca solo 1 ione positivo. 
 LA pompa viene definita **elettrogenica**, in quanto genera direttamente un contributo al potenziale elettrico di membrana.
 
-
 La pompa $Na/K$ è attiva in quanto per funzionare necessita di ATP che è l'elemento che permette di cambiarne la conformazione.
 
 #### Digossina
@@ -577,7 +575,7 @@ Il potassio continua ad uscire e il potenziale può diventare più negativo del 
 
 Questo fenomeno è chiamato **iperpolarizzazione**.
 
-I canali del potassio si chiudono si chiudono progressivamente e il potenziale ritorna verso il valore di riposo.
+I canali del potassio si chiudono progressivamente e il potenziale ritorna verso il valore di riposo.
 
 
 **$\boxed{\text{ FASE  4 }}$**
@@ -594,8 +592,8 @@ Esistono due periodi importanti.
   Perché molti canali del sodio sono *inattivati* e devono recuperare prima di poter essere riattivati.
 
 - **Periodo refrattario relativo** 
-  I canali del sodio hanno recuperato, ma la membrana può ancora essere iperpolarizzata e alcuni canali del potassio possono essere ancora aperti.
-  Può avvenire un nuovo potenziale d'azione solo se lo stimolo è più intendo del normale.
+  I canali del sodio hanno recuperato, ma la membrana può ancora essere iperpolarizzata perché alcuni canali del potassio sono ancora aperti.
+  Può avvenire un nuovo potenziale d'azione solo se lo stimolo è più intenso del normale.
 
 Servono per limitare la frequenza degli impulsi e favoriscono la propagazione del segnale lungo l'assone nella direzione fisiologica.
 
@@ -633,7 +631,7 @@ Tra le due cellule esiste un piccolo spazio chiamato **fessura sinaptica**.
 ![[Pasted image 20261102095022.png|300]]
 
 
-La sinapsi chimica è unidirezionale perché il terminale presinaptico è l'unico a contenere le vescicole mentre quello post contiene i recettori. Per com è strutturato il processo non può avvenire $\text{postsinaptico } \rightarrow \text{ presinaptico}$
+La sinapsi chimica è unidirezionale perché il terminale presinaptico è l'unico a contenere le vescicole mentre quello post contiene i recettori. Per com'è strutturato il processo non può avvenire $\text{postsinaptico } \rightarrow \text{ presinaptico}$
 
 
 **Processo**
@@ -646,7 +644,7 @@ Il calcio funziona da segnale che induce il rilascio dei neurotrasmettitori nell
 **3.** Nel terminale presinaptico sono presenti piccole sacche delimitate da membrana, chiamate **vescicole sinaptiche**, che contengono i neurotrasmettitori.
 L'aumento della concentrazione di calcio, porta le vescicole sinaptiche a fondersi con la membrana, liberando il contenuto delle vescicole all'esterno.
 
-**4.** Il processo con cui una vescicola si fonde con la membrana plasmatica e libera il proprio contenuto è lì**esocitosi**. I neurotrasmettitori contenuti all'interno delle vescicole vengono rilasciati nella fessura sinaptica e possono raggiungere la membrana postsinaptica
+**4.** Il processo con cui una vescicola si fonde con la membrana plasmatica e libera il proprio contenuto è l'**esocitosi**. I neurotrasmettitori contenuti all'interno delle vescicole vengono rilasciati nella fessura sinaptica e possono raggiungere la membrana postsinaptica.
 
 **5.** I neurotrasmettitori trasmettono informazioni da una cellula all'altra e per produrre una risposta devono legarsi a specifici recettori.
 Il legame tra neurotrasmettitore e recettore modifica il funzionamento della cellula postsinaptica.
@@ -750,7 +748,7 @@ Si parla di molecole più grandi che non possono attraversare liberamente il por
 *Importazione nel nucleo*
 Quando una proteina deve entrare nel nucleo, l'importina si lega ad essa formando un complesso.
 L'importina interagisce con le nucleoporine e permette alla proteine di attraversare il poro.
-Quando il complesso importine-proteina raggiunge il nucleo, Ran-GTP si lega all'importina, provocando il rilascio della proteine trasportata.
+Quando il complesso importine-proteina raggiunge il nucleo, Ran-GTP, che si trova già nel nucleo, si lega all'importina, provocando il rilascio della proteine trasportata.
 
 L'importina, legata a Ran-GTP, può tornare nel citosol dove la GTPasi ( proteine) idrolizza il GTP, liberando l'importina.
 
@@ -836,7 +834,8 @@ Una vescicola è una piccola struttura delimitata da una membrana, che permette 
 
 Il trasporto tramite vescicole avviene in diverse fasi:
 **1. Gemmazione**
-La gemmazione è il processo attraverso il quale una porzione della membrana di un organello si incurva verso il citosol (esterno) fino a staccarsi, formando una vescicola.
+La gemmazione è il processo attraverso il quale una porzione della 
+membrana di un organello si incurva verso il citosol (esterno) fino a staccarsi, formando una vescicola.
 Durante questo processo, le proteine da traportare vengono inserite nella vescicola. 
 La vescicola si separa dalla membrana di origine.
 
@@ -1082,7 +1081,7 @@ Il **RanGAP** è una proteina che favorisce l'idrolisi del GTP
 $$\boxed{\text{Ran-GTP}+H2​O→\text{ Ran-GDP }+P_i​}$$
 $P_i$ è il fosfato inorganico.
 
-Il RanGAP si trova sul lato citoplasmatico e favorisce la formazione di Ran-GDP nel citoplasma.
+Il RanGAP si trova sul lato **citoplasmatico** e favorisce la formazione di Ran-GDP nel citoplasma.
 
 La differenza tra il nucleo e il citoplasma per quanto riguarda la quantità di entrambe le molecole viene definito **gradiente di Ran**.
 
@@ -1123,7 +1122,8 @@ Vengono definiti *centrali energetiche della cellula*, perchè permettono di tra
 
 Ha una forma ovoidale (uovo) delimitato da una doppia membrana (interna ed esterna), costituite da un doppio strato fosfolipidico.
 
-### Struttura
+## 5.1 Struttura
+![[Pasted image 20261130151659.png]]
 ##### Membrana esterna
 La **membrana esterna** è la membrana che delimita il mitocondrio e lo separa dal citoplasma. 
 Contiene proteine chiamate **porine**, che formano canali attraverso cui possono passare le molecole e metaboliti. 
@@ -1149,7 +1149,7 @@ Contiene:
 - copie di DNA mitocondriale
 - molecole necessarie al metabolismo mitocondriale
 
-### Funzioni
+## 5.2 Funzioni
 
 I mitocondri svolgono diverse funzioni come 
 - **produzione di ATP**
@@ -1184,7 +1184,8 @@ I mitocondri sono organuli **semiautonomi** perché possiedono un proprio patrim
 Ma sono semi in quanto la maggior parte delle proteine mitocondriali viene codificata dal DNA nucleare.
 
 *Foto del DNA mitocondriale*
-![[Pasted image 20261105083337.png]]
+![[Pasted image 20261105083337.png|300]]
+
 
 Il DNA mitocondriale **mtDNA** ha una struttura circolare a doppio filamento. 
 Contiene circa 16.600 coppie di basi ed è presente in copie numerose all'interno della cellula. 
@@ -1233,6 +1234,7 @@ La respirazione avviene in diverse fasi:
 
 
 #### 1.  Glicolisi
+La glicolisi avviene nel citoplasma, precisamente nel citosol. 
 La glicolisi è il processo attraverso cui la cellula ricava energia dal glucosio.
 E' il processo attraverso cui una molecola di glucosio, contenente 6 atomi di carbonio, viene trasformata in due molecole di piruvato, ciascuna contenente 3 atomi di carbonio.
 $$\boxed{\text{ Glucosio }\rightarrow \text{ 2 molecole di piruvato }}$$
@@ -1243,7 +1245,7 @@ Avviene nel citoplasma e può essere divisa in due fasi:
 - **Fase di rendimento energetico**
   La cellula produce 4 molecole di ATP e 2 molecole di NADH.
   Anche se la cellula produce 4 molecole di ATP, ne produce in un certo senso 2 molecole di ATP, dato che avendo speso 2 prima, è come se lo stesse compensando.
-  Per ogni molecola di glucosio vengono prodotti: 2 molecole di piruvato - 2 ATP - 4 NADH.
+  Per ogni molecola di glucosio vengono prodotti: 2 molecole di piruvato - 2 ATP - 2 NADH.
   Il NADH trasporta elettroni, utilizzabili nella catena respiratoria.
 
 La glicolisi non richiede ossigeno quindi può avvenire anche in condizioni anaerobiche. 
@@ -1253,7 +1255,7 @@ Però in presenza di ossigeno, il piruvati prodotto viene trasportato nel mitoco
 #### 2.  Ossidazione del piruvato
 In questa fase il piruvato viene trasformato in ***acetil-CoA.***
 Il piruvato entra nel mitocondrio.
-Avviene nella matrice mitocondriale ed è catalizzata dal complesso della piruvato deidrogenasi. 
+Avviene nella matrice mitocondriale ed è catalizzata dal complesso della **piruvato deidrogenas**i. 
 Per ogni molecola di piruvato
 - Viene eliminato un atomo di carbonio sotto forma di $CO_2$ (viene prodotto $CO_2$ )
 - Il $NAD^+$ viene ridotto a $NADH$
@@ -1280,7 +1282,7 @@ La catena di trasporto degli elettroni è localizzata nella membrana mitocondria
 È costituita da 
 - quattro complessi proteici, denominati I, II, III e IV
 - da due trasportatori mobili di elettroni: il coenzima Q e il citocromo c.
-Nei quattro complessi, gli elettroni passando da complesso proteico all'altro, perdendo progressivamente energia, che verrà utilizzata per pompare protoni $H^+$. 
+Nei quattro complessi, gli elettroni passano da complesso proteico all'altro, perdendo progressivamente energia, che verrà utilizzata per pompare protoni $H^+$. 
 ![[Pasted image 20261105105039.png]]
 
 https://chatgpt.com/s/w_6aec51ac5a608191befc38d6f1233b3b
@@ -1309,6 +1311,19 @@ L'ossigeno riceve gli elettroni e si combina con protoni $H^+$, formando acqua.
 L'ossigeno è l'accettatore finale degli elettroni.
 Pompa protoni nello spazio intermembrana.
 
+> [!tip] Passaggio sintetico
+> 1. **Complesso I:** riceve gli elettroni dal NADH, pompa H⁺ e trasferisce gli elettroni al coenzima Q.
+>     
+> 2. **Complesso II:** riceve gli elettroni provenienti dal FADH₂ e li trasferisce al coenzima Q. Non pompa H⁺.
+>     
+> 3. **Coenzima Q:** porta gli elettroni al complesso III.
+>     
+> 4. **Complesso III:** pompa H⁺ e trasferisce gli elettroni al citocromo c.
+>     
+> 5. **Citocromo c:** porta gli elettroni al complesso IV.
+>     
+> 6. **Complesso IV:** pompa H⁺ e trasferisce gli elettroni all'ossigeno, che forma acqua.
+
 
 #### 5.  Fosforilazione ossidativa e sintesi di ATP
 La fase precedente non fa altro che accumulare i protoni nella spazio intermembrana, creando una differenza di concentrazione e carica elettrica tra i due lati della membrana.
@@ -1316,7 +1331,7 @@ Questa differenza prende il nome di **gradiente elettrochimico dei protoni**.
 Per **diffusione secondo un gradiente elettrochimico** i protoni tendono a spostare nella zona con meno concentrazione ma non può farlo da solo dato che la membrana mitocondriale interna è *impermeabile*, quindi necessita di una proteina specifica, **ATP sintasi**.
 ![[Pasted image 20261105105642.png]]
 
-Quando i protoni attraversano la membrana mitocondriale interna insieme l'ATP sintasi, forniscono all'ATP sintasi l'energia.
+Quando i protoni attraversano la membrana mitocondriale interna insieme l'ATP sintasi, forniscono  l'energia all'**ATP sintasi**.
 L'ATP sintasi utilizza poi questa energia per unire ADP e un gruppo fosfato inorganico $P_i$ per produrre ATP.$$\text{ energia + ADP } + P_i \rightarrow ATP$$ La produzione di ATP sfruttando il gradiente protonico viene chiamata **chemiosmosi**.
 L'insieme della catena respiratoria e della sintesi di ATP viene definito fosforilazione ossidativa.
 
@@ -1347,7 +1362,7 @@ Le proteine coinvolte sono:
 Permette ai mitocondri di condividere parte del loro contenuto, quindi è utile per esempio se un mitocondrio ha alcuni componenti funzionanti e un altro mitocondrio abbia componenti meno efficienti.
 
 #### Fissione
-![[Pasted image 20261105114049.png]]
+![[Pasted image 20261105114049.png|400]]
 La proteina principale coinvolta nel processo è **DRP1 (Dynamin-related protein 1)**.
 
 Il suo funzionamento è il seguente:
@@ -1373,7 +1388,8 @@ Il mitocondrio ha un potenziale di membrana mitocondriale dovuto al *trasporto d
 
 Quando il mitocondrio è danneggiato, può perdere il potenziale.
 
-![[Pasted image 20261105114729.png]]
+![[Pasted image 20261105114729.png|400]]
+
 A questo punto avviene una sequenza di eventi:
 1. Il mitocondrio perde il potenziale di membrana. È un segnale che indica che non sta funzionando correttamente.
 2. PINK1 si accumula sulla membrana mitocondriale esterna. In condizioni normali, infatti, PINK1 viene importata nel mitocondrio e degradata; quando il potenziale viene meno, questo processo si blocca.
@@ -1482,7 +1498,7 @@ Svolgono soprattutto due funzioni fondamentali:
  *ossidare* $\rightarrow$  si intende sottrarre elettroni a una molecola, come la perdita di atomi di idrogeno
  *detossificare*  $\rightarrow$ rendere meno dannose determinate sostanze che potrebbero compromettere il funzionamento cellulare.
 
-![[Pasted image 20261105153600.png]]
+![[Pasted image 20261105153600.png|450]]
 
 Il perossisoma è un piccolo organello tondeggiante, delimitato da una sola membrana lipidica.
 
@@ -1516,7 +1532,7 @@ Per esempio la **sindrome di Zellweger**.
 
 ## 6.1 Trasporto di proteine
 
-Alcune proteine necessarie al funzionamento dei perossisomi vengono prodotto dai perossisomi e successivamente trasportare all'interno di esso.
+Alcune proteine necessarie al funzionamento dei perossisomi vengono prodotte dai perossisomi e successivamente trasportare all'interno di esso.
 
 Il trasporto delle proteine nei perossisomi avviene in modalità post-traduzionale, cioè la proteina viene prima sintetizzata dai ribosomi nel citoplasma e poi successivamente trasportata nel perossisoma, anche se sono già correttamente ripiegate.
 
@@ -1556,7 +1572,7 @@ La cellula deve trasportare un enzima all'interno di un perossisoma.
 5. Si realizza il processo di importazione, attraverso un sistema che può coinvolgere la formazione di un poro transiente.
 6. La proteina viene rilasciata all'interno del perossisoma.
 7. Il recettore Pex5 viene ubiquitinato, riconosciuto da Pex1 e Pex6 ed estratto dalla membrana grazie all'ATP.
-8. Il recettore ritorna nel citoplasma e può essere riutilizzato.
+8. Il recettore ri torna nel citoplasma e può essere riutilizzato.
 
 
 ## 6.3  Perossine e biogenesi perossisomiale
@@ -1721,7 +1737,7 @@ La dimensione del reticolo endoplasmatico rugoso dipende dalla quantità di prot
 I ribosomi permettono di produrre proteine nel RER. 
 Esistono due categorie di proteine:
 - **proteine destinate alla via secretoria**: proteine che devono raggiungere una destinazione diversa dal citoplasma
-- proteine destinare a rimanere nel citoplasma
+- proteine destinate a rimanere nel citoplasma
 
 
 Le proteine destinate verso il RER vengono riconosciute tramite una sequenza segnale da una particella chiamata SRP (*Signal Recognition Particle*).
@@ -1755,7 +1771,7 @@ Le cisterne sono delimitate da una singola membrana e presentano delle estremit�
 L'apparato di Golgi viene dopo il reticolo endoplasmatico.
 Il RE si occupa della produzione e prime modificazione delle proteine mentre l'apparato di Golgi si occupa della loro maturazione, modificazione e distribuzione.
 
-![[Pasted image 20261108142244.png]]
+![[Pasted image 20261108142244.png|400]]
 Il Golgi presenta due facce:
 - **Faccia cis** rivolta verso RE. È la parte che riceve le vescicole provenienti dal reticolo endoplasmatico.
 - **Faccia trans** rivolta verso la membrana plasmatica. Da qui partono le vescicole dirette verso le destinazioni finali.
@@ -1764,7 +1780,7 @@ L'apparato di Golgi è costituito da tre parti:
 - Cis-Golgi network
 - Cisterne intermedie
 - Trans-Golgi network
-![[Pasted image 20261108161230.png]]
+![[Pasted image 20261108161230.png|400]]
 
 
 $\boxed{\text{ Cis-Golgi network (CGN) }}$ 
@@ -1872,11 +1888,11 @@ L'aggiunta della catena nella proteina bersaglio avviene mentre la proteina vien
 
 ![[Pasted image 20261108183558.png]]
 
-L'aggiunta della proteina è utile per controllare la proteina e per il suo ripiegamento e per farlo viene aiutato da due proteine : **Calnexina** e **calreticulina**
+L'aggiunta dello zucchero è utile per controllare la proteina e per il suo ripiegamento e per farlo viene aiutato da due proteine : **Calnexina** e **calreticulina**
 
 Sia la calnexina e la calreticulina sono due chaperon, cioè proteine che aiutano altre proteine ad assumere la corretta conformazione 3d.
 La calnexina è una proteina integrale (immersa) di membrana del RE.
-La calreticulina èuna proteine *solubile*, cioè è una proteina che non è legata alle membrane ed è capace di sciogliersi liberamente in un ambiente acquoso, presente nel lume del RE.
+La calreticulina è una proteine *solubile*, cioè è una proteina che non è legata alle membrane ed è capace di sciogliersi liberamente in un ambiente acquoso, presente nel lume del RE.
 
 **Processo**
 **1.** Quando una proteina riceve la catena oligosaccaridica durante la N-glicosilazione, questa catena viene successivamente modificata attraverso la rimozione di alcuni zuccheri, facendola passare da 14 zuccheri a una struttura che possiede un singolo residuo di glucosio terminale.
@@ -1979,23 +1995,23 @@ Avviene in diverse fasi:
 
 ## 7.8  Fibrosi cistica
 
-La fibrosi cistica è un esempio di come un difetto nel ripiegamento di una proteina possa provocare una malattia.
+La **fibrosi cistica** è una malattia genetica ereditaria causata da mutazioni del gene **CFTR**, che contiene le informazioni per produrre una proteina che funziona da canale per il passaggio degli ioni cloruro (Cl⁻) attraverso la membrana cellulare. Questo canale contribuisce a regolare anche il movimento dell'acqua.
 
-È una patologia genetica ereditaria che interessa soprattutto l'apparato respiratorio e quello digerente.
+La proteina CFTR si trova sulla **membrana apicale delle cellule epiteliali**, cioè la superficie della cellula rivolta verso l'esterno o verso una cavità.
 
-È causata da mutazioni del gene CFTR, che contiene informazioni necessarie per produrre una proteina che funziona come canale per il passaggio di ioni cloruro ( $CL^-$ ) attraverso la membrana cellulare e contribuisce a regolare il movimento degli ioni e dell'acqua.
+### **Cosa succede nella mutazione ΔF508?**
 
-La proteina CFTR è presente sulla membrana apicale di numerose cellule epiteliali.
-La membrana apicale è la superficie della cellula epiteliale rivolta verso una superficie esterna.
+Una delle mutazioni più frequenti è **ΔF508 (o F508del)**, che consiste nella perdita di un amminoacido, la **fenilalanina (F)**, nella posizione 508 della proteina.
 
-CFTR è importante a livello delle vie respiratorie, perché il musco deve mantenere una consistenza fluida per poter essere rimosso dalle ciglia dell'epitelio respiratorio. Se è troppo denso e viscoso, è più difficile rimuoverlo.
+Questa perdita altera il ripiegamento della proteina CFTR, che non riesce a raggiungere la sua corretta conformazione.
 
-CFTR può subire diverse mutazioni tra cui **$\Delta F508$** o **F508del**.
-Il simbolo $\Delta$ indica una delezione, cioè la perdita di un elemento, in questo caso viene eliminato la fenilalanina $F$ nella posizione 508 della proteina.
+Di conseguenza:
 
-Non raggiungerà mai la membrana plasmatica perché il controllo qualità del RE riconosce che CFTR non ha raggiunto la conformazione corretta, quindi la proteina viene indirizzata verso il sistema ERAD.
-La proteina quindi viene retrotraslocata nel citosol, ubiquitinata e degradata dal proteasoma. 
-La quantità di CFTR che raggiunge la membrana plasmatica sarà ridotta, alterando il trasporto degli ioni. 
+1. Il controllo qualità del **reticolo endoplasmatico (RE)** riconosce che la proteina è ripiegata male.
+    
+2. La proteina viene indirizzata al sistema **ERAD**, che la retrotrasloca nel citosol.
+    
+3. Viene marcata con l'ubiquitina e degradata dal proteasoma.
 
 A livello respiratorio, la superficie delle vie aeree perde la capacità di mantenere adeguatamente idratato il muco. 
 Il muco diventa più denso e difficile da eliminare favorendo infezioni respiratorie e danni progressivi al tessuto polmonare.
@@ -2005,9 +2021,10 @@ Può provocare insufficienza pancreatica esocrina e malassorbimento dei grassi e
 
 Una soluzione al difetto di CFTR è un farmaco **lumacaftor**. 
 Questo farmaco aiutano la proteina a raggiungere una conformazione più stabile. 
-Lumacaftor viene utilzzato in associazione con ivafactor, un potenziatore che migliora l'attività del canale CFTR.
+Lumacaftor viene utilzzato in associazione con ivacaftor, un potenziatore che migliora l'attività del canale CFTR.
 
-Il lumacaftor favorisce la maturazione e il trasporto della proteina mentre ivafactor migliora la funzionalità del canale.
+Il lumacaftor favorisce la maturazione e il trasporto della proteina mentre ivacaf
+tor migliora la funzionalità del canale.
 
 
 ---
@@ -2023,7 +2040,7 @@ Le proteine possono essere rilasciate all'esterno della cellula attraverso due m
 **2.**  Secrezione regolata
 La differenza riguarda il momento in cui le vescicole si fondono con la membrana plasmatica.
 
-La **secrezione costitutiva** avviene senza richiedere uno specifico segnale esterno ed è la modalità più utilizzata dalla cellule eucariotiche. Avviene in maniera continua
+La **secrezione costitutiva** avviene senza richiedere uno specifico segnale esterno ed è la modalità più utilizzata dalla cellule eucariotiche. Avviene in maniera continua.
 Le vescicole si formano a partire dal trans-Golgi network e vengono trasportate verso la membrana plasmatica.
 Una volta raggiunto la membrana, si fondono con essa attraverso l'**esocitosi**.
 Possono rilasciare diverse sostanze come proteine, enzimi o componenti delle matrice extracellulare.
@@ -2066,64 +2083,3 @@ Un potenziale di membrana arriva, portando l'ingresso del calcio che favorisce l
 
 -----
 ---
-
-# 8.  Traffico Vescicolare
-
-Il **traffico vescicolare** è il sistema attraverso il quale la cellula sposta proteine, lipidi e altre molecole da un compartimento all'altro, utilizzando le vescicole.
-
-Le cellule eucariotiche sono costituiti da diversi compartimenti come:
-- **RE** sintetizza molte proteine e lipidi
-- **apparato di Golgi** modifica, seleziona e smista proteine e lipidi
-- **endosomi** ricevono e smistano materiale proveniente dalla membrana plasmatica
-- **lisosomi** degradano macromolecole
-- **membrana plasmatica** delimita la cellula e regola gli scambi con l'ambiente esterno.
-
-Il traffico vescicolare ha diverse funzioni come:
-- trasportare proteine e lipidi
-- recuperare e riciclare componenti della membrana
-- trasportare materiali destinati alla degradazione nei lisosomi
-
-## 8.1   Formazione delle vescicole
-
-La cellula deve stabilire quali molecole devono essere trasportate chiamate **cargo**. 
-La selezione del cargo avviene in due modi:
-- le proteine di trasporto riconoscono direttamente il cargo
-- i recettori di cargo riconoscono le molecole da trasportare, permettendone l'inclusione nella vescica
-
-Una avviata la selezione del cargo, sulla superficie citosolica della membrana iniziano ad assemblarsi le **proteine di rivestimento**.
-
-*superficie citosolica* $\rightarrow$ lato di una membrana rivolto verso il citosol
-
-Le proteine di rivestimento svolgono due funzioni:
-- favoriscono la curvatura della membrana, permettendo la formazione della vescicola
-- contribuiscono alla selezione del cargo all'interno della vescicola
-
-Man mano che le proteine di rivestimento si assemblano, la membrana comincia ad incurvarsi verso il citosol, formando una protuberanza.
-La protuberanza si approfondisce finendo a racchiudere il materiale selezionato.
-La vescicola continua a rimanere collegata alla membrana di origine attraverso una porzione sottile chiamata *collo* o *istmo*.
-Interviene poi una proteina chiamata **dinamina** che li separa, assemblandosi intorno al collo della vescicola. 
-
-Una volta separata, la vescicola perde il proprio rivestimento proteico in quanto servono solo durante la formazione della vescicola. 
-
-## 8.2  Proteine di rivestimento 
-
-Le proteine di rivestimento esistono tre principali sistemi di rivestimento:
-- Clatrina
-- COPI
-- COPII
-
-La **clatrina** è una proteina che si organizza in strutture chiamate **Triskelion**, formate da 3 catene che si dispongono come tre bracci uniti in un punto centrale. 
-La clatrina interviene in due percorsi:
-- **Dalla membrana verso gli endososomi :** permette l'endocitosi
-- **Dal trans-Golgi verso gli endosomi :** permette il trasporto di proteine destinate ai lisosomi, attraverso il sistema endosomale
-
-**COPI** è un complesso proteico coinvolto nel trasporto **retrogado**. 
-Interviene soprattutto dall'apparato di Golgi verso il RE e tra le cisterne dell'apparato di Golgi.
-E' utile per esempio se delle proteine, che devono rimanere nel RE, finiscono nel Golgi e quindi devono tornare indietro.
-
-**COPIII** è coinvolto nel trasporto **anterogrado**, cioè dal RE verso l'apparato di Golgi.
-Si assembla in regioni specializzate del RE chiamate *ER exit sites*, dove vengono anche selezionate le proteine destinate a lasciare il RE e raggiungere il Golgi
-![[Pasted image 20261110160548.png]]
-
-Una volta che la vescicola si è staccata dalla membrana, questo rivestimento viene rimosso, questa fase è chiamata **uncoating**.
-				La sua rimozione consente alla vescicola di esporre le proteine coinvolte nel riconoscimento e11111111111111111\11q\\\\q1\1qqq
